@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data set or program, please cite it as below."
+title: "Data and program for: AI Agents for Smart Shop-Floor Operations: A Factorial Discrete-Event Simulation of Component Effects and Operational Trade-offs"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-25
+authors:
+  - family-names: Mannayee
+    given-names: Giriraj
+    affiliation: "School of Mechanical Engineering, Vellore Institute of Technology, Vellore, India"
+    email: m.giriraj@vit.ac.in
+keywords:
+  - multi-agent systems
+  - smart manufacturing
+  - factorial simulation experiment
+  - preventive maintenance
+  - energy-aware production
+  - quality inspection
