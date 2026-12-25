@@ -1,0 +1,57 @@
+name,value,unit,meaning,typical_plant_source
+N_REP,72,runs,Replications per configuration,Chosen by the user
+N_JOBS,100,jobs,Jobs per batch,Production order
+SHIFT,480,min,Shift length,Shift plan
+BUFFER_CAP,4,jobs,Limit for labelling buffer waiting,Layout plan
+RELEASE_INTERVAL,3.0,min,Interval between job releases,MES release log
+RELEASE_JITTER,0.25,min,Largest random delay of a release,MES release log
+DUE_ALLOWANCE,95,min,Due date after release,ERP order data
+N_FAMILIES,4,count,Product families,ERP product master
+PROC_MEAN_1,7.5,min,"Mean processing time, stage 1",MES or PLC cycle log
+PROC_MEAN_2,8.0,min,"Mean processing time, stage 2",MES or PLC cycle log
+PROC_MEAN_3,7.0,min,"Mean processing time, stage 3",MES or PLC cycle log
+PROC_SD_1,1.1,min,"Standard deviation, stage 1",MES or PLC cycle log
+PROC_SD_2,1.2,min,"Standard deviation, stage 2",MES or PLC cycle log
+PROC_SD_3,1.0,min,"Standard deviation, stage 3",MES or PLC cycle log
+PROC_MIN,3.0,min,Shortest processing time,MES or PLC cycle log
+SETUP_SAME,0.8,min,"Set-up, same family",MES set-up records
+SETUP_CHANGE,2.4,min,Set-up after a change of family,MES set-up records
+WEAR_LOW,0.004,per operation,Smallest loss of health,Condition monitoring trend
+WEAR_HIGH,0.014,per operation,Largest loss of health,Condition monitoring trend
+HEALTH_MIN,0.35,-,Lower limit of health,Condition monitoring trend
+FAIL_BASE,0.012,per operation,Failure probability at full health,CMMS failure history
+FAIL_SLOPE,0.055,per operation,Increase with loss of health,CMMS failure history with condition data
+FAIL_MAX,0.25,per operation,Upper limit,CMMS failure history
+REPAIR_LOW,22,min,Shortest repair,CMMS repair orders
+REPAIR_HIGH,38,min,Longest repair,CMMS repair orders
+REPAIR_GAIN,0.06,-,Health gained by a repair,Condition data before and after repair
+PM_THRESHOLD,0.74,-,Health threshold for service,Policy setting
+PM_DURATION,10,min,Service time,CMMS service orders
+PM_GAIN,0.22,-,Health gained by a service,Condition data before and after service
+HEALTH_WEIGHT,18,min,Weight of health in dispatching,Policy setting
+DEFECT_BASE,0.008,per operation,Defect probability at full health,Quality records
+DEFECT_SLOPE,0.11,per operation,Increase with loss of health,Quality records with condition data
+DEFECT_CHANGE,0.008,per operation,Increase after a change of family,Quality records with set-up data
+DEFECT_MAX,0.30,per operation,Upper limit,Quality records
+INSPECT_MIN,0.5,min,Inspection time,Inspection station log
+P_DETECT,0.92,-,Detection probability,Inspection capability study
+REWORK_MIN,4,min,Rework time,Rework records
+REWORK_SUCCESS,0.95,-,Success probability of rework,Rework records
+ROUTE_A_LOW,4.0,min,"Shortest travel time, route A",AGV fleet log
+ROUTE_A_HIGH,6.0,min,"Longest travel time, route A",AGV fleet log
+ROUTE_B_LOW,2.5,min,"Shortest travel time, route B",AGV fleet log
+ROUTE_B_HIGH,5.5,min,"Longest travel time, route B",AGV fleet log
+P_PROC_1,10,kW,"Processing power, stage 1",Power meter
+P_PROC_2,9,kW,"Processing power, stage 2",Power meter
+P_PROC_3,8,kW,"Processing power, stage 3",Power meter
+P_SETUP,5,kW,Set-up power,Power meter
+P_IDLE,1.5,kW,Idle power,Power meter
+P_STANDBY,0.25,kW,Standby power,Power meter
+P_SERVICE,2,kW,Power during service,Power meter
+P_REPAIR,0.8,kW,Power during repair,Power meter
+P_INSPECT,1,kW,Inspection power,Power meter
+P_REWORK,7,kW,Rework power,Power meter
+P_TRANSPORT,2,kW,AGV power during travel,AGV battery log
+STANDBY_AFTER,6,min,Idle time before standby,Policy setting
+WAKE_UP,0.5,min,Wake-up time,Machine controller
+E_RESTART,0.025,kWh,Energy of one restart,Power meter
