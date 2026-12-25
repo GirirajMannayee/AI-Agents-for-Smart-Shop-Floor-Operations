@@ -1,0 +1,7 @@
+﻿Agent,Input,Action,Governing rule,Output to the shared state,Factor
+Dispatch,"Availability am, health Hm",Assigns a job to one of two machines,Equation 1,Machine index,HD
+Machine state,"Operation, health",Updates health and draws failures,Equations 2 and 3,"Health, failure, repair interval",Always active
+Maintenance,Health before the operation,Starts a service,Hm < 0.74,"Service interval, improved health",PM
+Quality,Defect flag of the finished job,Inspects and reworks,Equation 5,"Final defect status, added time",QI
+Energy,Idle gap of the machine,Selects idle or standby,Standby after 6 min,"Power state, wake-up time",EM
+Material,"Completed operation, route times",Selects a route,Minimum travel time,Arrival time at the next stage,MC

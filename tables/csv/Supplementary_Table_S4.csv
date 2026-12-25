@@ -1,0 +1,22 @@
+﻿Parameter,Stage 1 or general value,Stage 2,Stage 3,Unit,Use
+"Processing time, mean ± SD",7.5 ± 1.1,8.0 ± 1.2,7.0 ± 1.0,min,Lower limit 3 min
+Processing power,10,9,8,kW,Energy
+Machines,2,2,2,count,Parallel machines per stage
+Jobs per batch; shift,100; 480,–,–,count; min,Workload
+Release interval †,"3 + U(0, 0.25)",–,–,min,Workload
+Due date after release,95,–,–,min,Tardiness
+Product families,"4, equal probability",–,–,count,Set-up
+"Set-up, same or new family",0.8 or 2.4,same,same,min,5 kW
+Initial health; lower limit,1.00; 0.35,same,same,–,Equation 2
+Wear per operation,"U(0.004, 0.014)",same,same,–,Equation 2
+Failure probability,0.012 + 0.055(1 − Hm),same,same,per operation,Limit 0.25
+Repair time; health gain,"U(22, 38); 0.06",same,same,min; –,0.8 kW
+Service threshold †; time †; gain,0.74; 10; 0.22,same,same,–; min; –,"PM, 2 kW"
+Defect probability,0.008 + 0.11(1 − Hm),same,same,per operation,+0.008 after a change of family; limit 0.30
+Inspection; detection,–,–,0.5; 0.92,min; –,"QI, 1 kW"
+Rework; success,–,–,4; 0.95,min; –,"QI, 7 kW"
+Health weight †,18,same,same,min,HD
+Idle and standby power,1.5; 0.25,same,same,kW,EM for standby
+Standby delay †; wake-up; restart,6; 0.5; 0.025,same,same,min; min; kWh,EM
+Route A; route B,"U(4, 6); U(2.5, 5.5)",same,–,min,MC for route B; 2 kW
+Seeds,20261225–20261296,–,–,–,72 replications

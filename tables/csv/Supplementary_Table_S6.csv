@@ -1,0 +1,9 @@
+﻿Check,Method,Records,Result,Criterion,Outcome
+Completeness,Unique run and operation keys,"2,304 runs; 691,200 operations",0 duplicates,0,Passed
+Job route,Three operations per job in temporal order,"230,400 jobs",0 violations,0,Passed
+Downtime intervals,Overlap on the same machine,"20,833 intervals",0 overlaps,0,Passed
+Health limits,Health between 0.35 and 1.00,"691,200 operations",0 violations,0,Passed
+Reproduction,Complete experiment repeated,All run and event values,Largest deviation < 10−9,Rounding error only,Passed
+Dispatch weight of zero,HD compared with the default rule,"2,304 runs",Identical,Identical results expected,Passed
+Rework rule,Share of reworked jobs still defective,"9,476 reworked jobs",3.5%,About 5%; jobs share 72 blocks,Consistent
+Buffer limit,"Limit varied from 1 to 1,000 places","2,304 runs per limit",Identical results for limits of 2 or more,Influence on the schedule,Schedule independent of the limit

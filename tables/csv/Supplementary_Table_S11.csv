@@ -1,0 +1,9 @@
+﻿Data group,Synthetic reference value,Parameters in the file,Typical plant source,Proposed acceptance criterion,Supporting study
+Cycle and set-up times,7.0–8.0 min; 0.8 or 2.4 min,"PROC_MEAN, PROC_SD, SETUP_SAME, SETUP_CHANGE",MES or controller cycle log,Simulated output within 5% of recorded output,Qin et al. (2023)
+Orders and release,"100 jobs, every 3 min","N_JOBS, RELEASE_INTERVAL, DUE_ALLOWANCE",Order data and MES release log,Mean tardiness within 10% of records,Zhang et al. (2024b)
+Health and failure,Wear 0.004–0.014; failure 0.012 + 0.055(1 − Hm),"WEAR, FAIL_BASE, FAIL_SLOPE",Condition monitoring and CMMS failure history,Acceptable fit of observed times between failures,Ghaleb et al. (2020)
+Repair and service,22–38 min; 10 min,"REPAIR, PM_THRESHOLD, PM_DURATION, PM_GAIN",CMMS repair and service orders,Downtime within 10% of records,Pal et al. (2023)
+Defects and inspection,Detection 0.92; rework success 0.95,"DEFECT, P_DETECT, REWORK_SUCCESS",Quality records and inspection capability study,Detection rate known within ±5 percentage points,Leberruyer et al. (2023)
+Energy,0.25–10 kW by state,"P_PROC, P_SETUP, P_IDLE, P_STANDBY and others",Power meters for each machine state,Shift energy within 5% of metered values,Wu and Sun (2018)
+Transport,Route A 4–6 min; route B 2.5–5.5 min,"ROUTE_A, ROUTE_B, P_TRANSPORT",AGV fleet and battery log,Travel times within 10% of records,Li et al. (2025)
+Complete line,Verified simulation,All 56 parameters,Digital twin linked to a production line,Predictions checked against unseen shifts,Tao and Zhang (2017)

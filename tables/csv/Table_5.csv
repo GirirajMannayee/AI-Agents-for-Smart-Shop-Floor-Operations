@@ -1,0 +1,8 @@
+﻿Effect,Basis of the expected value,Expected,Simulated [95% CI],Origin,Interpretation
+Defective jobs that escape inspection (%),Equation 5,12.6,"13.2 [10.5, 15.9]",Assumption,Follows from the assumed detection and rework probabilities
+Transport energy saved by MC (kWh),"200 trips, mean times 5.00 and 3.91 min, 2 kW",7.29,"7.27 [7.17, 7.37]",Assumption,Follows from the assumed travel times
+Net downtime of PM (min),Equation 8 with the simulated numbers of services and avoided failures,24.0,"23.9 [16.6, 31.2]",Time balance,"At 10 min, service adds more time than it saves; shorter services reverse this (Section 4.10)"
+Longest useful service time (min),Mean repair time × avoided failures / services,6.0,5.7 (interpolated),Time balance,Limit for the maintenance policy at a threshold of 0.74
+Throughput gain of MC (jobs per shift),None,–,"+1.08 [0.93, 1.23]",Emergent,Depends on the vehicle as a bottleneck and on the workload
+Makespan added by QI (min),Upper limit: half of the added work at stage 3,≤ 41,"+9.3 [7.6, 11.1]",Emergent,Most of the added work falls into existing idle time
+Failures avoided by HD (per batch),Equal wear on both machines,about 0,"−0.05 [−0.17, 0.08]",Structure,Dispatching balances wear; the default rule is sufficient

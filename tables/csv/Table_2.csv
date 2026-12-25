@@ -1,0 +1,6 @@
+﻿Policy (code),Off,On,Parameters,Mechanism,Related study
+Health-aware dispatch (HD),First available machine,Lowest value of am + λ(1 − Hm),λ = 18 min,Distribution of wear between two machines,Qin et al. (2023)
+Preventive maintenance (PM),Repair after failure only,Service if Hm < 0.74,10 min; health +0.22,"Health, and thus failures and defects",Zhang et al. (2024c)
+Quality inspection (QI),No inspection,"Inspection of every finished job, rework of detected defects",0.5 min; detection 0.92; rework 4 min; success 0.95,Removal of defective jobs; time at stage 3,Schmitt et al. (2020)
+Energy standby (EM),Idle at 1.5 kW,Standby at 0.25 kW after 6 min idle,Wake-up 0.5 min; restart 0.025 kWh,Power during long idle gaps,Wu and Sun (2018)
+Material route selection (MC),"Route A, 4–6 min",Shorter of routes A and B,"Route B, 2.5–5.5 min",Travel time of the vehicle,Peng et al. (2024)

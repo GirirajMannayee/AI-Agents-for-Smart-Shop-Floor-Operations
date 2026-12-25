@@ -1,0 +1,13 @@
+﻿Effect,t-test p,Wilcoxon p,Sign-flip p,Bootstrap 95% CI,Agreement
+"Quality inspection, escaped defects",< 0.001,< 0.001,< 0.001,"[−8.54, −7.31]",All significant
+"Preventive maintenance, escaped defects",< 0.001,< 0.001,< 0.001,"[−1.44, −1.03]",All significant
+"Preventive maintenance, failures",< 0.001,< 0.001,< 0.001,"[−1.44, −0.97]",All significant
+"Preventive maintenance, downtime",< 0.001,< 0.001,< 0.001,"[16.68, 30.87]",All significant
+"Preventive maintenance, throughput",< 0.001,< 0.001,< 0.001,"[−1.02, −0.50]",All significant
+"Quality inspection, makespan",< 0.001,< 0.001,< 0.001,"[7.68, 11.10]",All significant
+"Energy standby, batch energy",< 0.001,< 0.001,< 0.001,"[−6.66, −6.02]",All significant
+"Energy standby, throughput",< 0.001,< 0.001,< 0.001,"[−0.14, −0.05]",All significant
+"Route selection, batch energy",< 0.001,< 0.001,< 0.001,"[−8.23, −7.82]",All significant
+"Route selection, throughput",< 0.001,< 0.001,< 0.001,"[0.94, 1.23]",All significant
+"Health-aware dispatch, batch energy",0.089,0.094,0.090,"[−0.32, 0.02]",None significant
+"Health-aware dispatch, makespan",0.129,0.112,0.129,"[−1.96, 0.22]",None significant

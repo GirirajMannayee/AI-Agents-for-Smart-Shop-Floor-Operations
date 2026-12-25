@@ -1,0 +1,9 @@
+﻿Study,Scheduling,Maintenance,Quality,Energy,Type of evidence
+Zhang et al. (2022b),Yes,Partly (failures),–,–,Multi-agent testbed
+Zhang et al. (2023),Yes,Yes,–,–,Numerical experiments
+Pal et al. (2023),Yes,Yes,–,–,11 problem instances
+Ghaleb et al. (2020),Yes,Yes,–,Yes,Numerical study
+Li et al. (2020),Yes,Partly (breakdowns),–,Yes,Test case
+Leberruyer et al. (2023),–,–,Yes,–,Industrial case study
+Nie et al. (2023),Yes,–,–,–,Design case with digital twin
+Present study,Yes (dispatch rule),Yes (threshold),"Yes (inspection, rework)",Yes (power states),"Synthetic factorial simulation, 2,304 runs"

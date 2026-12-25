@@ -1,0 +1,15 @@
+﻿Outcome,Pair,Estimate,95% CI,Adjusted p,Explanation
+Throughput (jobs),QI × MC,−0.26,"[−0.41, −0.10]",0.017,Inspection moves the constraint towards stage 3
+Throughput (jobs),EM × MC,−0.11,"[−0.17, −0.05]",0.011,Small loss through wake-up times
+Makespan (min),PM × QI,−2.43,"[−3.57, −1.29]",< 0.001,"Fewer defects, less rework"
+Makespan (min),EM × MC,+0.71,"[0.28, 1.15]",0.016,Small loss through wake-up times
+Mean tardiness (min),PM × QI,−0.37,"[−0.60, −0.15]",0.015,"Fewer defects, less rework"
+Mean tardiness (min),QI × MC,+0.72,"[0.42, 1.03]",< 0.001,Inspection reduces the benefit of transport
+Mean tardiness (min),EM × MC,+0.25,"[0.08, 0.41]",0.033,Small loss through wake-up times
+Batch energy (kWh),PM × QI,−0.96,"[−1.13, −0.79]",< 0.001,Less rework energy
+Batch energy (kWh),PM × EM,+0.33,"[0.15, 0.50]",0.003,Services use part of the idle gaps
+Batch energy (kWh),QI × EM,−0.62,"[−0.79, −0.46]",< 0.001,The joint saving is larger than the sum
+Batch energy (kWh),QI × MC,+0.18,"[0.07, 0.28]",0.007,The joint saving is slightly smaller
+Batch energy (kWh),EM × MC,+0.52,"[0.41, 0.64]",< 0.001,Both policies act on the same idle time
+Escaped defects (percentage points),PM × QI,+1.91,"[1.55, 2.28]",< 0.001,Inspection removes defects that PM would prevent
+Downtime (min),EM × MC,+1.45,"[0.54, 2.36]",0.022,Changed event order; no direct mechanism

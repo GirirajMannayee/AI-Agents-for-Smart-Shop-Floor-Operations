@@ -1,0 +1,919 @@
+sweep,value,factor,outcome,effect,CI95_half_width
+buffer,1,health_dispatch,throughput_jobs_per_shift,0.026041666666666668,0.23445457214792312
+buffer,1,health_dispatch,makespan_min,0.21670259131798364,1.6999105328203108
+buffer,1,health_dispatch,failures,0.06336805555555555,0.10194667588140577
+buffer,1,health_dispatch,downtime_all_min,1.0844988872191257,3.2065657277408173
+buffer,1,health_dispatch,process_defect_rate_pct,0.0668402777777778,0.1284231878944449
+buffer,1,health_dispatch,escaped_defect_rate_pct,0.017361111111111112,0.07469410217794073
+buffer,1,health_dispatch,total_energy_kwh,0.08690407969480098,0.2115501167968676
+buffer,1,health_dispatch,total_transport_wait_min,-9.565908095599916,9.336175174614212
+buffer,1,health_dispatch,total_buffer_wait_min,27.241833319046528,82.74875429568704
+buffer,1,preventive_maintenance,throughput_jobs_per_shift,-1.1111111111111112,0.4185467159295069
+buffer,1,preventive_maintenance,makespan_min,-3.0594668025730845,4.28221425234822
+buffer,1,preventive_maintenance,failures,-1.1831597222222223,0.24878328938549954
+buffer,1,preventive_maintenance,downtime_all_min,23.9893626968222,7.581254283780716
+buffer,1,preventive_maintenance,process_defect_rate_pct,-2.1553819444444446,0.3590156551872403
+buffer,1,preventive_maintenance,escaped_defect_rate_pct,-1.2274305555555556,0.20134941636661519
+buffer,1,preventive_maintenance,total_energy_kwh,0.5495874856872819,0.40746479205328334
+buffer,1,preventive_maintenance,total_transport_wait_min,-83.19414381524923,25.765564625623558
+buffer,1,preventive_maintenance,total_buffer_wait_min,6.8735901205879495,84.6509062399031
+buffer,1,quality_inspection,throughput_jobs_per_shift,-1.2916666666666667,0.2976297090880755
+buffer,1,quality_inspection,makespan_min,10.674462711013835,2.0350240857609627
+buffer,1,quality_inspection,failures,0.013020833333333334,0.03156105890893654
+buffer,1,quality_inspection,downtime_all_min,0.25740225587301624,0.8521638481434919
+buffer,1,quality_inspection,process_defect_rate_pct,0.0026041666666666696,0.05508749015300949
+buffer,1,quality_inspection,escaped_defect_rate_pct,-7.923611111111111,0.625352014579295
+buffer,1,quality_inspection,total_energy_kwh,3.9129709913153996,0.2980839625218772
+buffer,1,quality_inspection,total_transport_wait_min,-5.958196898821673e-15,0.0
+buffer,1,quality_inspection,total_buffer_wait_min,287.0201839578597,73.9774188942726
+buffer,1,energy_management,throughput_jobs_per_shift,-0.1111111111111111,0.08747090130562951
+buffer,1,energy_management,makespan_min,0.6272988479741076,0.8437733445570681
+buffer,1,energy_management,failures,-0.0078125,0.03297335167617284
+buffer,1,energy_management,downtime_all_min,-0.20369044078446225,1.0283659429592382
+buffer,1,energy_management,process_defect_rate_pct,-0.030381944444444427,0.045651502466270755
+buffer,1,energy_management,escaped_defect_rate_pct,-0.005208333333333315,0.032210151539750924
+buffer,1,energy_management,total_energy_kwh,-10.86493273698984,0.7700020335511422
+buffer,1,energy_management,total_transport_wait_min,1.395841829206847,1.6092793871806021
+buffer,1,energy_management,total_buffer_wait_min,42.539321683676434,20.72330040747221
+buffer,1,material_coordination,throughput_jobs_per_shift,1.0972222222222223,0.18197269873857969
+buffer,1,material_coordination,makespan_min,-7.180724083029359,1.2195914684799014
+buffer,1,material_coordination,failures,-0.026909722222222224,0.031065170587018118
+buffer,1,material_coordination,downtime_all_min,-0.6864244535937423,0.9504085065369363
+buffer,1,material_coordination,process_defect_rate_pct,-0.05121527777777778,0.08090699307834016
+buffer,1,material_coordination,escaped_defect_rate_pct,-0.01736111111111112,0.04299400266696429
+buffer,1,material_coordination,total_energy_kwh,-8.086781384292154,0.21564800815839513
+buffer,1,material_coordination,total_transport_wait_min,-923.1718155622711,97.97412506184207
+buffer,1,material_coordination,total_buffer_wait_min,484.22157302247456,97.00491339214503
+buffer,2,health_dispatch,throughput_jobs_per_shift,0.0546875,0.15775715749039576
+buffer,2,health_dispatch,makespan_min,-0.8526960368783447,1.1074220463417928
+buffer,2,health_dispatch,failures,0.04600694444444445,0.12568935740461817
+buffer,2,health_dispatch,downtime_all_min,0.4503646687988043,4.0062752692321135
+buffer,2,health_dispatch,process_defect_rate_pct,0.06163194444444445,0.1437630262479462
+buffer,2,health_dispatch,escaped_defect_rate_pct,0.030381944444444444,0.08836144353461298
+buffer,2,health_dispatch,total_energy_kwh,-0.1498281142475085,0.17312678522624025
+buffer,2,health_dispatch,total_transport_wait_min,-10.60611315348295,11.210494534356787
+buffer,2,health_dispatch,total_buffer_wait_min,-31.830304422992768,33.32814493302111
+buffer,2,preventive_maintenance,throughput_jobs_per_shift,-0.7647569444444444,0.2695006572507457
+buffer,2,preventive_maintenance,makespan_min,-0.46063457604948177,2.344261693666969
+buffer,2,preventive_maintenance,failures,-1.2005208333333333,0.23741859317028902
+buffer,2,preventive_maintenance,downtime_all_min,23.887015437309095,7.290893447237881
+buffer,2,preventive_maintenance,process_defect_rate_pct,-2.1588541666666665,0.3678344563710083
+buffer,2,preventive_maintenance,escaped_defect_rate_pct,-1.2317708333333333,0.21084448481311324
+buffer,2,preventive_maintenance,total_energy_kwh,0.6458280523587315,0.2785569400037976
+buffer,2,preventive_maintenance,total_transport_wait_min,-81.54351467971452,25.924512513310674
+buffer,2,preventive_maintenance,total_buffer_wait_min,-3.771947943293468,50.28546636023849
+buffer,2,quality_inspection,throughput_jobs_per_shift,-1.0998263888888888,0.24476165171697817
+buffer,2,quality_inspection,makespan_min,9.325572840427355,1.7601995795487646
+buffer,2,quality_inspection,failures,-0.013020833333333334,0.03018335728344294
+buffer,2,quality_inspection,downtime_all_min,-0.44009368730040904,0.921232979871894
+buffer,2,quality_inspection,process_defect_rate_pct,0.014756944444444427,0.06100465794987105
+buffer,2,quality_inspection,escaped_defect_rate_pct,-7.926215277777778,0.620612445151262
+buffer,2,quality_inspection,total_energy_kwh,3.6909667535141577,0.3072496414833341
+buffer,2,quality_inspection,total_transport_wait_min,1.1102230246251565e-15,0.0
+buffer,2,quality_inspection,total_buffer_wait_min,154.17119486538937,52.53467342276102
+buffer,2,energy_management,throughput_jobs_per_shift,-0.0859375,0.04634135467701706
+buffer,2,energy_management,makespan_min,0.47093208470834735,0.2922570155284985
+buffer,2,energy_management,failures,0.028645833333333332,0.025370981686410117
+buffer,2,energy_management,downtime_all_min,0.6324832320102809,0.6951439873152798
+buffer,2,energy_management,process_defect_rate_pct,-0.02864583333333333,0.0472180949052117
+buffer,2,energy_management,escaped_defect_rate_pct,-0.013020833333333324,0.026079557209719658
+buffer,2,energy_management,total_energy_kwh,-6.3410000256693815,0.3328697872330304
+buffer,2,energy_management,total_transport_wait_min,1.412888267899054,0.9688756555419398
+buffer,2,energy_management,total_buffer_wait_min,21.390631162737648,15.196728323201171
+buffer,2,material_coordination,throughput_jobs_per_shift,1.0842013888888888,0.1506694243443043
+buffer,2,material_coordination,makespan_min,-6.619458020507984,1.1559567331154108
+buffer,2,material_coordination,failures,-0.033854166666666664,0.06072735946336634
+buffer,2,material_coordination,downtime_all_min,-1.268184569677956,1.781043349187693
+buffer,2,material_coordination,process_defect_rate_pct,0.028645833333333315,0.08999477697434326
+buffer,2,material_coordination,escaped_defect_rate_pct,0.004340277777777766,0.04580651963625728
+buffer,2,material_coordination,total_energy_kwh,-8.01833008743909,0.20709272630744913
+buffer,2,material_coordination,total_transport_wait_min,-911.4761303991711,99.10467351444618
+buffer,2,material_coordination,total_buffer_wait_min,390.50005911855806,84.00773537239286
+buffer,4,health_dispatch,throughput_jobs_per_shift,0.0546875,0.15775715749039576
+buffer,4,health_dispatch,makespan_min,-0.8526960368783447,1.1074220463417928
+buffer,4,health_dispatch,failures,0.04600694444444445,0.12568935740461817
+buffer,4,health_dispatch,downtime_all_min,0.4503646687988043,4.0062752692321135
+buffer,4,health_dispatch,process_defect_rate_pct,0.06163194444444445,0.1437630262479462
+buffer,4,health_dispatch,escaped_defect_rate_pct,0.030381944444444444,0.08836144353461298
+buffer,4,health_dispatch,total_energy_kwh,-0.1498281142475085,0.17312678522624025
+buffer,4,health_dispatch,total_transport_wait_min,-10.60611315348295,11.210494534356787
+buffer,4,health_dispatch,total_buffer_wait_min,-26.569722365323646,23.745462875637454
+buffer,4,preventive_maintenance,throughput_jobs_per_shift,-0.7647569444444444,0.2695006572507457
+buffer,4,preventive_maintenance,makespan_min,-0.46063457604948177,2.344261693666969
+buffer,4,preventive_maintenance,failures,-1.2005208333333333,0.23741859317028902
+buffer,4,preventive_maintenance,downtime_all_min,23.887015437309095,7.290893447237881
+buffer,4,preventive_maintenance,process_defect_rate_pct,-2.1588541666666665,0.3678344563710083
+buffer,4,preventive_maintenance,escaped_defect_rate_pct,-1.2317708333333333,0.21084448481311324
+buffer,4,preventive_maintenance,total_energy_kwh,0.6458280523587315,0.2785569400037976
+buffer,4,preventive_maintenance,total_transport_wait_min,-81.54351467971452,25.924512513310674
+buffer,4,preventive_maintenance,total_buffer_wait_min,-17.133542568393757,43.75327118530447
+buffer,4,quality_inspection,throughput_jobs_per_shift,-1.0998263888888888,0.24476165171697817
+buffer,4,quality_inspection,makespan_min,9.325572840427355,1.7601995795487646
+buffer,4,quality_inspection,failures,-0.013020833333333334,0.03018335728344294
+buffer,4,quality_inspection,downtime_all_min,-0.44009368730040904,0.921232979871894
+buffer,4,quality_inspection,process_defect_rate_pct,0.014756944444444427,0.06100465794987105
+buffer,4,quality_inspection,escaped_defect_rate_pct,-7.926215277777778,0.620612445151262
+buffer,4,quality_inspection,total_energy_kwh,3.6909667535141577,0.3072496414833341
+buffer,4,quality_inspection,total_transport_wait_min,1.1102230246251565e-15,0.0
+buffer,4,quality_inspection,total_buffer_wait_min,68.20944080420041,40.181579004344044
+buffer,4,energy_management,throughput_jobs_per_shift,-0.0859375,0.04634135467701706
+buffer,4,energy_management,makespan_min,0.47093208470834735,0.2922570155284985
+buffer,4,energy_management,failures,0.028645833333333332,0.025370981686410117
+buffer,4,energy_management,downtime_all_min,0.6324832320102809,0.6951439873152798
+buffer,4,energy_management,process_defect_rate_pct,-0.02864583333333333,0.0472180949052117
+buffer,4,energy_management,escaped_defect_rate_pct,-0.013020833333333324,0.026079557209719658
+buffer,4,energy_management,total_energy_kwh,-6.3410000256693815,0.3328697872330304
+buffer,4,energy_management,total_transport_wait_min,1.412888267899054,0.9688756555419398
+buffer,4,energy_management,total_buffer_wait_min,15.157662090213794,13.213935864650157
+buffer,4,material_coordination,throughput_jobs_per_shift,1.0842013888888888,0.1506694243443043
+buffer,4,material_coordination,makespan_min,-6.619458020507984,1.1559567331154108
+buffer,4,material_coordination,failures,-0.033854166666666664,0.06072735946336634
+buffer,4,material_coordination,downtime_all_min,-1.268184569677956,1.781043349187693
+buffer,4,material_coordination,process_defect_rate_pct,0.028645833333333315,0.08999477697434326
+buffer,4,material_coordination,escaped_defect_rate_pct,0.004340277777777766,0.04580651963625728
+buffer,4,material_coordination,total_energy_kwh,-8.01833008743909,0.20709272630744913
+buffer,4,material_coordination,total_transport_wait_min,-911.4761303991711,99.10467351444618
+buffer,4,material_coordination,total_buffer_wait_min,260.86214830866015,69.6984465690341
+buffer,8,health_dispatch,throughput_jobs_per_shift,0.0546875,0.15775715749039576
+buffer,8,health_dispatch,makespan_min,-0.8526960368783447,1.1074220463417928
+buffer,8,health_dispatch,failures,0.04600694444444445,0.12568935740461817
+buffer,8,health_dispatch,downtime_all_min,0.4503646687988043,4.0062752692321135
+buffer,8,health_dispatch,process_defect_rate_pct,0.06163194444444445,0.1437630262479462
+buffer,8,health_dispatch,escaped_defect_rate_pct,0.030381944444444444,0.08836144353461298
+buffer,8,health_dispatch,total_energy_kwh,-0.1498281142475085,0.17312678522624025
+buffer,8,health_dispatch,total_transport_wait_min,-10.60611315348295,11.210494534356787
+buffer,8,health_dispatch,total_buffer_wait_min,-6.197035559150944,9.254538864958123
+buffer,8,preventive_maintenance,throughput_jobs_per_shift,-0.7647569444444444,0.2695006572507457
+buffer,8,preventive_maintenance,makespan_min,-0.46063457604948177,2.344261693666969
+buffer,8,preventive_maintenance,failures,-1.2005208333333333,0.23741859317028902
+buffer,8,preventive_maintenance,downtime_all_min,23.887015437309095,7.290893447237881
+buffer,8,preventive_maintenance,process_defect_rate_pct,-2.1588541666666665,0.3678344563710083
+buffer,8,preventive_maintenance,escaped_defect_rate_pct,-1.2317708333333333,0.21084448481311324
+buffer,8,preventive_maintenance,total_energy_kwh,0.6458280523587315,0.2785569400037976
+buffer,8,preventive_maintenance,total_transport_wait_min,-81.54351467971452,25.924512513310674
+buffer,8,preventive_maintenance,total_buffer_wait_min,-23.61597027601352,24.238437312807278
+buffer,8,quality_inspection,throughput_jobs_per_shift,-1.0998263888888888,0.24476165171697817
+buffer,8,quality_inspection,makespan_min,9.325572840427355,1.7601995795487646
+buffer,8,quality_inspection,failures,-0.013020833333333334,0.03018335728344294
+buffer,8,quality_inspection,downtime_all_min,-0.44009368730040904,0.921232979871894
+buffer,8,quality_inspection,process_defect_rate_pct,0.014756944444444427,0.06100465794987105
+buffer,8,quality_inspection,escaped_defect_rate_pct,-7.926215277777778,0.620612445151262
+buffer,8,quality_inspection,total_energy_kwh,3.6909667535141577,0.3072496414833341
+buffer,8,quality_inspection,total_transport_wait_min,1.1102230246251565e-15,0.0
+buffer,8,quality_inspection,total_buffer_wait_min,8.757948813402171,11.838057872482148
+buffer,8,energy_management,throughput_jobs_per_shift,-0.0859375,0.04634135467701706
+buffer,8,energy_management,makespan_min,0.47093208470834735,0.2922570155284985
+buffer,8,energy_management,failures,0.028645833333333332,0.025370981686410117
+buffer,8,energy_management,downtime_all_min,0.6324832320102809,0.6951439873152798
+buffer,8,energy_management,process_defect_rate_pct,-0.02864583333333333,0.0472180949052117
+buffer,8,energy_management,escaped_defect_rate_pct,-0.013020833333333324,0.026079557209719658
+buffer,8,energy_management,total_energy_kwh,-6.3410000256693815,0.3328697872330304
+buffer,8,energy_management,total_transport_wait_min,1.412888267899054,0.9688756555419398
+buffer,8,energy_management,total_buffer_wait_min,2.507446014657004,1.9109618782490316
+buffer,8,material_coordination,throughput_jobs_per_shift,1.0842013888888888,0.1506694243443043
+buffer,8,material_coordination,makespan_min,-6.619458020507984,1.1559567331154108
+buffer,8,material_coordination,failures,-0.033854166666666664,0.06072735946336634
+buffer,8,material_coordination,downtime_all_min,-1.268184569677956,1.781043349187693
+buffer,8,material_coordination,process_defect_rate_pct,0.028645833333333315,0.08999477697434326
+buffer,8,material_coordination,escaped_defect_rate_pct,0.004340277777777766,0.04580651963625728
+buffer,8,material_coordination,total_energy_kwh,-8.01833008743909,0.20709272630744913
+buffer,8,material_coordination,total_transport_wait_min,-911.4761303991711,99.10467351444618
+buffer,8,material_coordination,total_buffer_wait_min,67.98690646991281,33.678987885820504
+buffer,1000,health_dispatch,throughput_jobs_per_shift,0.0546875,0.15775715749039576
+buffer,1000,health_dispatch,makespan_min,-0.8526960368783447,1.1074220463417928
+buffer,1000,health_dispatch,failures,0.04600694444444445,0.12568935740461817
+buffer,1000,health_dispatch,downtime_all_min,0.4503646687988043,4.0062752692321135
+buffer,1000,health_dispatch,process_defect_rate_pct,0.06163194444444445,0.1437630262479462
+buffer,1000,health_dispatch,escaped_defect_rate_pct,0.030381944444444444,0.08836144353461298
+buffer,1000,health_dispatch,total_energy_kwh,-0.1498281142475085,0.17312678522624025
+buffer,1000,health_dispatch,total_transport_wait_min,-10.60611315348295,11.210494534356787
+buffer,1000,health_dispatch,total_buffer_wait_min,0.0,0.0
+buffer,1000,preventive_maintenance,throughput_jobs_per_shift,-0.7647569444444444,0.2695006572507457
+buffer,1000,preventive_maintenance,makespan_min,-0.46063457604948177,2.344261693666969
+buffer,1000,preventive_maintenance,failures,-1.2005208333333333,0.23741859317028902
+buffer,1000,preventive_maintenance,downtime_all_min,23.887015437309095,7.290893447237881
+buffer,1000,preventive_maintenance,process_defect_rate_pct,-2.1588541666666665,0.3678344563710083
+buffer,1000,preventive_maintenance,escaped_defect_rate_pct,-1.2317708333333333,0.21084448481311324
+buffer,1000,preventive_maintenance,total_energy_kwh,0.6458280523587315,0.2785569400037976
+buffer,1000,preventive_maintenance,total_transport_wait_min,-81.54351467971452,25.924512513310674
+buffer,1000,preventive_maintenance,total_buffer_wait_min,0.0,0.0
+buffer,1000,quality_inspection,throughput_jobs_per_shift,-1.0998263888888888,0.24476165171697817
+buffer,1000,quality_inspection,makespan_min,9.325572840427355,1.7601995795487646
+buffer,1000,quality_inspection,failures,-0.013020833333333334,0.03018335728344294
+buffer,1000,quality_inspection,downtime_all_min,-0.44009368730040904,0.921232979871894
+buffer,1000,quality_inspection,process_defect_rate_pct,0.014756944444444427,0.06100465794987105
+buffer,1000,quality_inspection,escaped_defect_rate_pct,-7.926215277777778,0.620612445151262
+buffer,1000,quality_inspection,total_energy_kwh,3.6909667535141577,0.3072496414833341
+buffer,1000,quality_inspection,total_transport_wait_min,1.1102230246251565e-15,0.0
+buffer,1000,quality_inspection,total_buffer_wait_min,0.0,0.0
+buffer,1000,energy_management,throughput_jobs_per_shift,-0.0859375,0.04634135467701706
+buffer,1000,energy_management,makespan_min,0.47093208470834735,0.2922570155284985
+buffer,1000,energy_management,failures,0.028645833333333332,0.025370981686410117
+buffer,1000,energy_management,downtime_all_min,0.6324832320102809,0.6951439873152798
+buffer,1000,energy_management,process_defect_rate_pct,-0.02864583333333333,0.0472180949052117
+buffer,1000,energy_management,escaped_defect_rate_pct,-0.013020833333333324,0.026079557209719658
+buffer,1000,energy_management,total_energy_kwh,-6.3410000256693815,0.3328697872330304
+buffer,1000,energy_management,total_transport_wait_min,1.412888267899054,0.9688756555419398
+buffer,1000,energy_management,total_buffer_wait_min,0.0,0.0
+buffer,1000,material_coordination,throughput_jobs_per_shift,1.0842013888888888,0.1506694243443043
+buffer,1000,material_coordination,makespan_min,-6.619458020507984,1.1559567331154108
+buffer,1000,material_coordination,failures,-0.033854166666666664,0.06072735946336634
+buffer,1000,material_coordination,downtime_all_min,-1.268184569677956,1.781043349187693
+buffer,1000,material_coordination,process_defect_rate_pct,0.028645833333333315,0.08999477697434326
+buffer,1000,material_coordination,escaped_defect_rate_pct,0.004340277777777766,0.04580651963625728
+buffer,1000,material_coordination,total_energy_kwh,-8.01833008743909,0.20709272630744913
+buffer,1000,material_coordination,total_transport_wait_min,-911.4761303991711,99.10467351444618
+buffer,1000,material_coordination,total_buffer_wait_min,0.0,0.0
+release,3,health_dispatch,throughput_jobs_per_shift,0.0546875,0.15775715749039576
+release,3,health_dispatch,makespan_min,-0.8526960368783447,1.1074220463417928
+release,3,health_dispatch,failures,0.04600694444444445,0.12568935740461817
+release,3,health_dispatch,downtime_all_min,0.4503646687988043,4.0062752692321135
+release,3,health_dispatch,process_defect_rate_pct,0.06163194444444445,0.1437630262479462
+release,3,health_dispatch,escaped_defect_rate_pct,0.030381944444444444,0.08836144353461298
+release,3,health_dispatch,total_energy_kwh,-0.1498281142475085,0.17312678522624025
+release,3,health_dispatch,total_transport_wait_min,-10.60611315348295,11.210494534356787
+release,3,health_dispatch,total_buffer_wait_min,-26.569722365323646,23.745462875637454
+release,3,preventive_maintenance,throughput_jobs_per_shift,-0.7647569444444444,0.2695006572507457
+release,3,preventive_maintenance,makespan_min,-0.46063457604948177,2.344261693666969
+release,3,preventive_maintenance,failures,-1.2005208333333333,0.23741859317028902
+release,3,preventive_maintenance,downtime_all_min,23.887015437309095,7.290893447237881
+release,3,preventive_maintenance,process_defect_rate_pct,-2.1588541666666665,0.3678344563710083
+release,3,preventive_maintenance,escaped_defect_rate_pct,-1.2317708333333333,0.21084448481311324
+release,3,preventive_maintenance,total_energy_kwh,0.6458280523587315,0.2785569400037976
+release,3,preventive_maintenance,total_transport_wait_min,-81.54351467971452,25.924512513310674
+release,3,preventive_maintenance,total_buffer_wait_min,-17.133542568393757,43.75327118530447
+release,3,quality_inspection,throughput_jobs_per_shift,-1.0998263888888888,0.24476165171697817
+release,3,quality_inspection,makespan_min,9.325572840427355,1.7601995795487646
+release,3,quality_inspection,failures,-0.013020833333333334,0.03018335728344294
+release,3,quality_inspection,downtime_all_min,-0.44009368730040904,0.921232979871894
+release,3,quality_inspection,process_defect_rate_pct,0.014756944444444427,0.06100465794987105
+release,3,quality_inspection,escaped_defect_rate_pct,-7.926215277777778,0.620612445151262
+release,3,quality_inspection,total_energy_kwh,3.6909667535141577,0.3072496414833341
+release,3,quality_inspection,total_transport_wait_min,1.1102230246251565e-15,0.0
+release,3,quality_inspection,total_buffer_wait_min,68.20944080420041,40.181579004344044
+release,3,energy_management,throughput_jobs_per_shift,-0.0859375,0.04634135467701706
+release,3,energy_management,makespan_min,0.47093208470834735,0.2922570155284985
+release,3,energy_management,failures,0.028645833333333332,0.025370981686410117
+release,3,energy_management,downtime_all_min,0.6324832320102809,0.6951439873152798
+release,3,energy_management,process_defect_rate_pct,-0.02864583333333333,0.0472180949052117
+release,3,energy_management,escaped_defect_rate_pct,-0.013020833333333324,0.026079557209719658
+release,3,energy_management,total_energy_kwh,-6.3410000256693815,0.3328697872330304
+release,3,energy_management,total_transport_wait_min,1.412888267899054,0.9688756555419398
+release,3,energy_management,total_buffer_wait_min,15.157662090213794,13.213935864650157
+release,3,material_coordination,throughput_jobs_per_shift,1.0842013888888888,0.1506694243443043
+release,3,material_coordination,makespan_min,-6.619458020507984,1.1559567331154108
+release,3,material_coordination,failures,-0.033854166666666664,0.06072735946336634
+release,3,material_coordination,downtime_all_min,-1.268184569677956,1.781043349187693
+release,3,material_coordination,process_defect_rate_pct,0.028645833333333315,0.08999477697434326
+release,3,material_coordination,escaped_defect_rate_pct,0.004340277777777766,0.04580651963625728
+release,3,material_coordination,total_energy_kwh,-8.01833008743909,0.20709272630744913
+release,3,material_coordination,total_transport_wait_min,-911.4761303991711,99.10467351444618
+release,3,material_coordination,total_buffer_wait_min,260.86214830866015,69.6984465690341
+release,3.5,health_dispatch,throughput_jobs_per_shift,-0.1232638888888889,0.14754827364084672
+release,3.5,health_dispatch,makespan_min,0.9140752997308366,1.0567948429141665
+release,3.5,health_dispatch,failures,0.08680555555555555,0.09668720439533107
+release,3.5,health_dispatch,downtime_all_min,2.4953127303265954,2.927884251425774
+release,3.5,health_dispatch,process_defect_rate_pct,-0.02343750000000002,0.11022150290246786
+release,3.5,health_dispatch,escaped_defect_rate_pct,-0.009548611111111112,0.07091503512497462
+release,3.5,health_dispatch,total_energy_kwh,0.13713544639121597,0.1805095698302265
+release,3.5,health_dispatch,total_transport_wait_min,2.1527966244988597,9.614734887336484
+release,3.5,health_dispatch,total_buffer_wait_min,15.04823384113157,31.982138178748997
+release,3.5,preventive_maintenance,throughput_jobs_per_shift,-0.7743055555555556,0.24784401932006195
+release,3.5,preventive_maintenance,makespan_min,-0.626543606393718,2.470443795935793
+release,3.5,preventive_maintenance,failures,-1.25,0.23853005833796526
+release,3.5,preventive_maintenance,downtime_all_min,22.574619740299095,7.421311688004717
+release,3.5,preventive_maintenance,process_defect_rate_pct,-2.1223958333333335,0.34294551429057396
+release,3.5,preventive_maintenance,escaped_defect_rate_pct,-1.1970486111111112,0.18760802893123274
+release,3.5,preventive_maintenance,total_energy_kwh,0.6581742328520842,0.2812982290347491
+release,3.5,preventive_maintenance,total_transport_wait_min,-79.11941817332003,27.299457503283676
+release,3.5,preventive_maintenance,total_buffer_wait_min,-6.000446399494493,46.174752683376916
+release,3.5,quality_inspection,throughput_jobs_per_shift,-1.0642361111111112,0.2419818069813997
+release,3.5,quality_inspection,makespan_min,9.559728927866868,1.7542397832398713
+release,3.5,quality_inspection,failures,0.010416666666666666,0.02799672729520345
+release,3.5,quality_inspection,downtime_all_min,0.31109341487381037,0.8582693898709949
+release,3.5,quality_inspection,process_defect_rate_pct,0.02170138888888887,0.06226974781487921
+release,3.5,quality_inspection,escaped_defect_rate_pct,-7.995659722222222,0.6383870916512371
+release,3.5,quality_inspection,total_energy_kwh,3.7312238701431135,0.3040508398192381
+release,3.5,quality_inspection,total_transport_wait_min,-4.033810322804736e-15,0.0
+release,3.5,quality_inspection,total_buffer_wait_min,65.67571816244156,38.4104593434793
+release,3.5,energy_management,throughput_jobs_per_shift,-0.041666666666666664,0.04042858598536353
+release,3.5,energy_management,makespan_min,0.12646818333751408,0.2480378246861078
+release,3.5,energy_management,failures,0.001736111111111111,0.01940487934040099
+release,3.5,energy_management,downtime_all_min,0.024714744967111582,0.5333568508371571
+release,3.5,energy_management,process_defect_rate_pct,-0.007812499999999996,0.03520148277567178
+release,3.5,energy_management,escaped_defect_rate_pct,-0.0026041666666666544,0.01715549571967711
+release,3.5,energy_management,total_energy_kwh,-6.419475772230042,0.34754825354147556
+release,3.5,energy_management,total_transport_wait_min,1.7676694615223845,1.2500574319988682
+release,3.5,energy_management,total_buffer_wait_min,9.381890452900612,9.948068332178757
+release,3.5,material_coordination,throughput_jobs_per_shift,1.0520833333333333,0.15135023059737412
+release,3.5,material_coordination,makespan_min,-6.8822032019017545,1.2202468898367709
+release,3.5,material_coordination,failures,-0.0625,0.07361983488437052
+release,3.5,material_coordination,downtime_all_min,-1.8743519071290988,2.1001343379398816
+release,3.5,material_coordination,process_defect_rate_pct,-0.03732638888888892,0.08692870232761418
+release,3.5,material_coordination,escaped_defect_rate_pct,-0.026909722222222238,0.048793194538164525
+release,3.5,material_coordination,total_energy_kwh,-8.066690792096791,0.19622142580527902
+release,3.5,material_coordination,total_transport_wait_min,-902.4280601162071,98.69384166652583
+release,3.5,material_coordination,total_buffer_wait_min,266.66171093044863,70.5611964689511
+release,4,health_dispatch,throughput_jobs_per_shift,0.0763888888888889,0.15171556388061996
+release,4,health_dispatch,makespan_min,-0.1398192259109824,1.0033016630346872
+release,4,health_dispatch,failures,-0.003472222222222222,0.10951503923180977
+release,4,health_dispatch,downtime_all_min,0.17853684617809792,3.1669488578979386
+release,4,health_dispatch,process_defect_rate_pct,-0.028645833333333322,0.1461822819666983
+release,4,health_dispatch,escaped_defect_rate_pct,-0.01388888888888888,0.08403437984598469
+release,4,health_dispatch,total_energy_kwh,-0.00852154472289188,0.14924872802448286
+release,4,health_dispatch,total_transport_wait_min,-2.9848025269570653,9.431299089519284
+release,4,health_dispatch,total_buffer_wait_min,-28.362666016964983,32.06755114748716
+release,4,preventive_maintenance,throughput_jobs_per_shift,-0.8125,0.2651881727691523
+release,4,preventive_maintenance,makespan_min,0.48798415218972024,2.3613786036225948
+release,4,preventive_maintenance,failures,-1.1684027777777777,0.24447574377531794
+release,4,preventive_maintenance,downtime_all_min,25.116551672559204,7.448276018875802
+release,4,preventive_maintenance,process_defect_rate_pct,-2.1171875,0.3390745653444003
+release,4,preventive_maintenance,escaped_defect_rate_pct,-1.1840277777777777,0.18260600986508302
+release,4,preventive_maintenance,total_energy_kwh,0.8021578274714731,0.2545566975220186
+release,4,preventive_maintenance,total_transport_wait_min,-85.30323291014513,25.958004878162328
+release,4,preventive_maintenance,total_buffer_wait_min,-11.84259176913113,43.730383213319556
+release,4,quality_inspection,throughput_jobs_per_shift,-1.0694444444444444,0.25363563061416716
+release,4,quality_inspection,makespan_min,9.445190088900643,1.8286473683266014
+release,4,quality_inspection,failures,0.015625,0.0348382078481991
+release,4,quality_inspection,downtime_all_min,0.43951992210064117,1.000892288432998
+release,4,quality_inspection,process_defect_rate_pct,0.013020833333333315,0.04131590485091166
+release,4,quality_inspection,escaped_defect_rate_pct,-8.020833333333334,0.6382903521444825
+release,4,quality_inspection,total_energy_kwh,3.7214225325081376,0.3182417809810367
+release,4,quality_inspection,total_transport_wait_min,-4.428556287115902e-15,0.0
+release,4,quality_inspection,total_buffer_wait_min,71.78247056501606,39.60216029724042
+release,4,energy_management,throughput_jobs_per_shift,-0.022569444444444444,0.03263700151128716
+release,4,energy_management,makespan_min,0.18953703865998367,0.22975498996387694
+release,4,energy_management,failures,0.008680555555555556,0.018331448856816944
+release,4,energy_management,downtime_all_min,0.31005624122856873,0.5616872652557359
+release,4,energy_management,process_defect_rate_pct,-0.000868055555555547,0.03693293889065667
+release,4,energy_management,escaped_defect_rate_pct,0.005208333333333341,0.020586594863612532
+release,4,energy_management,total_energy_kwh,-6.439918152944092,0.342586705445453
+release,4,energy_management,total_transport_wait_min,0.20466191978715503,1.1889110624282992
+release,4,energy_management,total_buffer_wait_min,5.337961716372255,4.807392735874219
+release,4,material_coordination,throughput_jobs_per_shift,1.0052083333333333,0.16920123611629595
+release,4,material_coordination,makespan_min,-6.39842617628915,1.2722203121872662
+release,4,material_coordination,failures,0.006944444444444444,0.06397335438864782
+release,4,material_coordination,downtime_all_min,0.05313283270119099,1.9186668741617021
+release,4,material_coordination,process_defect_rate_pct,0.03732638888888887,0.0977218485274092
+release,4,material_coordination,escaped_defect_rate_pct,-0.008680555555555573,0.0511923348620095
+release,4,material_coordination,total_energy_kwh,-7.969799924215581,0.1888788106643151
+release,4,material_coordination,total_transport_wait_min,-897.9870187519666,96.02578851626492
+release,4,material_coordination,total_buffer_wait_min,279.22705569034576,69.17799348865202
+release,4.5,health_dispatch,throughput_jobs_per_shift,0.030381944444444444,0.1499181346443028
+release,4.5,health_dispatch,makespan_min,-0.5379138621419965,1.0693420108152267
+release,4.5,health_dispatch,failures,-0.024305555555555556,0.08807086703493551
+release,4.5,health_dispatch,downtime_all_min,-1.5092520835260803,2.5830836509387005
+release,4.5,health_dispatch,process_defect_rate_pct,0.011284722222222186,0.1511559277218767
+release,4.5,health_dispatch,escaped_defect_rate_pct,0.011284722222222225,0.08823528588244396
+release,4.5,health_dispatch,total_energy_kwh,-0.06524010740735504,0.1703637222332204
+release,4.5,health_dispatch,total_transport_wait_min,-9.078403714481228,9.112749884340996
+release,4.5,health_dispatch,total_buffer_wait_min,-10.490491259353469,31.54187195814547
+release,4.5,preventive_maintenance,throughput_jobs_per_shift,-0.8342013888888888,0.240434968404724
+release,4.5,preventive_maintenance,makespan_min,-0.048714340873257496,2.395814389095836
+release,4.5,preventive_maintenance,failures,-1.203125,0.2528942396693852
+release,4.5,preventive_maintenance,downtime_all_min,23.307819708539505,7.979827666851584
+release,4.5,preventive_maintenance,process_defect_rate_pct,-2.2074652777777777,0.3667334059469006
+release,4.5,preventive_maintenance,escaped_defect_rate_pct,-1.2491319444444444,0.20378188029805466
+release,4.5,preventive_maintenance,total_energy_kwh,0.7274944345281553,0.27009307663085325
+release,4.5,preventive_maintenance,total_transport_wait_min,-82.64127697560843,26.027012635473202
+release,4.5,preventive_maintenance,total_buffer_wait_min,-11.687043369179626,45.02308193416678
+release,4.5,quality_inspection,throughput_jobs_per_shift,-1.0755208333333333,0.2623425067126517
+release,4.5,quality_inspection,makespan_min,9.463689554642311,1.7911819759009258
+release,4.5,quality_inspection,failures,-0.012152777777777778,0.0464200485871322
+release,4.5,quality_inspection,downtime_all_min,-0.3957722215819094,1.356290528426822
+release,4.5,quality_inspection,process_defect_rate_pct,-0.025173611111111143,0.05965338471833285
+release,4.5,quality_inspection,escaped_defect_rate_pct,-7.959201388888889,0.6251962309723953
+release,4.5,quality_inspection,total_energy_kwh,3.697651800359589,0.299188599909856
+release,4.5,quality_inspection,total_transport_wait_min,8.758426083154013e-16,0.0
+release,4.5,quality_inspection,total_buffer_wait_min,66.12535072858918,36.817256282879356
+release,4.5,energy_management,throughput_jobs_per_shift,-0.014756944444444444,0.03375242689363043
+release,4.5,energy_management,makespan_min,0.22823170674462478,0.21287624737270316
+release,4.5,energy_management,failures,0.005208333333333333,0.018404958721092626
+release,4.5,energy_management,downtime_all_min,0.18999897582040673,0.5827667793821836
+release,4.5,energy_management,process_defect_rate_pct,0.002604166666666679,0.026712578449131733
+release,4.5,energy_management,escaped_defect_rate_pct,0.0026041666666666782,0.014465325811555897
+release,4.5,energy_management,total_energy_kwh,-6.443226714963083,0.3430657988069008
+release,4.5,energy_management,total_transport_wait_min,0.29485864594661304,0.8485887730458755
+release,4.5,energy_management,total_buffer_wait_min,5.893881588794248,5.475489241818973
+release,4.5,material_coordination,throughput_jobs_per_shift,1.0494791666666667,0.15391663095633357
+release,4.5,material_coordination,makespan_min,-6.274962852313016,0.9846256939783853
+release,4.5,material_coordination,failures,-0.020833333333333332,0.058850457004800814
+release,4.5,material_coordination,downtime_all_min,-0.5760481798282393,1.6687129956483435
+release,4.5,material_coordination,process_defect_rate_pct,0.023437500000000007,0.09342342374202264
+release,4.5,material_coordination,escaped_defect_rate_pct,0.0026041666666666696,0.04932644113181432
+release,4.5,material_coordination,total_energy_kwh,-8.014115340695598,0.17404789594102787
+release,4.5,material_coordination,total_transport_wait_min,-871.7400727169991,91.22868851947965
+release,4.5,material_coordination,total_buffer_wait_min,255.66712489409008,58.79278630824997
+release,5,health_dispatch,throughput_jobs_per_shift,0.06597222222222222,0.10984742601895868
+release,5,health_dispatch,makespan_min,-0.4464743022950874,1.002097279559463
+release,5,health_dispatch,failures,-0.019097222222222224,0.09372216734179088
+release,5,health_dispatch,downtime_all_min,-1.075510350064632,2.835078457464435
+release,5,health_dispatch,process_defect_rate_pct,-0.05208333333333334,0.13152434433255353
+release,5,health_dispatch,escaped_defect_rate_pct,-0.040798611111111105,0.08112573844579678
+release,5,health_dispatch,total_energy_kwh,-0.10815364113008011,0.17097821010180023
+release,5,health_dispatch,total_transport_wait_min,5.398605853626056,6.9391429652022625
+release,5,health_dispatch,total_buffer_wait_min,4.830038685103154,27.53831270035424
+release,5,preventive_maintenance,throughput_jobs_per_shift,-0.7847222222222222,0.2728548385284705
+release,5,preventive_maintenance,makespan_min,-0.6679172453606732,2.364161405416122
+release,5,preventive_maintenance,failures,-1.21875,0.2317862489045075
+release,5,preventive_maintenance,downtime_all_min,23.530517665128187,7.104177520432295
+release,5,preventive_maintenance,process_defect_rate_pct,-2.173611111111111,0.35217421542045957
+release,5,preventive_maintenance,escaped_defect_rate_pct,-1.2161458333333333,0.1969194822526914
+release,5,preventive_maintenance,total_energy_kwh,0.4896568832537158,0.2742314848546241
+release,5,preventive_maintenance,total_transport_wait_min,-34.94491039559756,17.65012506606066
+release,5,preventive_maintenance,total_buffer_wait_min,-8.571291884937317,40.815641415345674
+release,5,quality_inspection,throughput_jobs_per_shift,-1.0329861111111112,0.22107910257452623
+release,5,quality_inspection,makespan_min,8.530511404861086,1.7990654631613947
+release,5,quality_inspection,failures,-0.008680555555555556,0.027036797816827298
+release,5,quality_inspection,downtime_all_min,-0.19170166441354353,0.9676508105200532
+release,5,quality_inspection,process_defect_rate_pct,0.010416666666666673,0.05269513384073468
+release,5,quality_inspection,escaped_defect_rate_pct,-7.993923611111111,0.6219661355317587
+release,5,quality_inspection,total_energy_kwh,3.6402337733452077,0.30245668617915733
+release,5,quality_inspection,total_transport_wait_min,-2.7385501274087196e-15,0.0
+release,5,quality_inspection,total_buffer_wait_min,61.43150197540586,35.70728188976363
+release,5,energy_management,throughput_jobs_per_shift,-0.020833333333333332,0.027888001729922784
+release,5,energy_management,makespan_min,0.07323467687698029,0.2133980238022889
+release,5,energy_management,failures,-0.008680555555555556,0.01564929825528567
+release,5,energy_management,downtime_all_min,-0.2946029596201347,0.4311422331450042
+release,5,energy_management,process_defect_rate_pct,0.024305555555555563,0.03759029823376777
+release,5,energy_management,escaped_defect_rate_pct,0.021701388888888905,0.02515720092522306
+release,5,energy_management,total_energy_kwh,-6.199268907552612,0.3258919941008154
+release,5,energy_management,total_transport_wait_min,1.1040264327991995,1.0811901173888925
+release,5,energy_management,total_buffer_wait_min,2.5890557041481754,2.6922286219887663
+release,5,material_coordination,throughput_jobs_per_shift,0.8836805555555556,0.15053115570772135
+release,5,material_coordination,makespan_min,-5.7656198318941705,1.1214071981172715
+release,5,material_coordination,failures,-0.022569444444444444,0.06796831348966133
+release,5,material_coordination,downtime_all_min,-0.44101679972082886,2.0900816955594212
+release,5,material_coordination,process_defect_rate_pct,-0.0642361111111111,0.0943145789104875
+release,5,material_coordination,escaped_defect_rate_pct,-0.018229166666666657,0.057673948291589866
+release,5,material_coordination,total_energy_kwh,-7.935088653430354,0.17495463512307197
+release,5,material_coordination,total_transport_wait_min,-598.3800994216139,66.32537820272
+release,5,material_coordination,total_buffer_wait_min,145.80474064533084,43.31465881280002
+release,5.5,health_dispatch,throughput_jobs_per_shift,0.043402777777777776,0.08299458922154339
+release,5.5,health_dispatch,makespan_min,0.01427905510809118,0.8193292797243719
+release,5.5,health_dispatch,failures,-0.034722222222222224,0.09807032785304436
+release,5.5,health_dispatch,downtime_all_min,-0.7877219262573172,3.0177770374311494
+release,5.5,health_dispatch,process_defect_rate_pct,-0.05989583333333332,0.1332554646228399
+release,5.5,health_dispatch,escaped_defect_rate_pct,-0.029513888888888878,0.08801623219947417
+release,5.5,health_dispatch,total_energy_kwh,-0.0683896360655855,0.13837065449112237
+release,5.5,health_dispatch,total_transport_wait_min,0.4837111894201751,4.22133966996376
+release,5.5,health_dispatch,total_buffer_wait_min,-2.725084751631181,6.597273114370482
+release,5.5,preventive_maintenance,throughput_jobs_per_shift,-0.9913194444444444,0.2567162318000083
+release,5.5,preventive_maintenance,makespan_min,-0.6109611028554192,2.2189807879545658
+release,5.5,preventive_maintenance,failures,-1.1892361111111112,0.229679168842303
+release,5.5,preventive_maintenance,downtime_all_min,24.99475964414777,7.0385862661652965
+release,5.5,preventive_maintenance,process_defect_rate_pct,-2.2473958333333335,0.32628512770087725
+release,5.5,preventive_maintenance,escaped_defect_rate_pct,-1.2777777777777777,0.18475618440756625
+release,5.5,preventive_maintenance,total_energy_kwh,0.42938226807363666,0.26458549532504116
+release,5.5,preventive_maintenance,total_transport_wait_min,10.14321695030157,9.962254213217978
+release,5.5,preventive_maintenance,total_buffer_wait_min,21.420885747024684,19.154519667977922
+release,5.5,quality_inspection,throughput_jobs_per_shift,-0.8541666666666666,0.19066541071748805
+release,5.5,quality_inspection,makespan_min,7.122112602712018,1.4545996095537146
+release,5.5,quality_inspection,failures,-0.010416666666666666,0.026662774690497302
+release,5.5,quality_inspection,downtime_all_min,-0.23525257056219454,0.7887355881578387
+release,5.5,quality_inspection,process_defect_rate_pct,0.04600694444444442,0.06641690673419412
+release,5.5,quality_inspection,escaped_defect_rate_pct,-7.890625,0.6217736054097398
+release,5.5,quality_inspection,total_energy_kwh,3.468547758556521,0.29004974676853124
+release,5.5,quality_inspection,total_transport_wait_min,-1.2952601953960159e-15,0.0
+release,5.5,quality_inspection,total_buffer_wait_min,28.294718811597804,14.735758705646738
+release,5.5,energy_management,throughput_jobs_per_shift,-0.017361111111111112,0.019754001225361965
+release,5.5,energy_management,makespan_min,0.2925050300001899,0.18632325131547667
+release,5.5,energy_management,failures,0.001736111111111111,0.013937947467296066
+release,5.5,energy_management,downtime_all_min,0.02059051763314179,0.41534826227307725
+release,5.5,energy_management,process_defect_rate_pct,-0.0008680555555555463,0.024087864908683587
+release,5.5,energy_management,escaped_defect_rate_pct,-0.003472222222222209,0.01723524635313121
+release,5.5,energy_management,total_energy_kwh,-5.575582854392716,0.25158947550838295
+release,5.5,energy_management,total_transport_wait_min,0.6771826867084954,0.4529147040153141
+release,5.5,energy_management,total_buffer_wait_min,1.3356860873312981,1.424667191931138
+release,5.5,material_coordination,throughput_jobs_per_shift,0.7465277777777778,0.12824712162263296
+release,5.5,material_coordination,makespan_min,-4.727074936529631,0.8043665646662124
+release,5.5,material_coordination,failures,-0.03125,0.056801482711943074
+release,5.5,material_coordination,downtime_all_min,-0.8892631380652518,1.4865477982958808
+release,5.5,material_coordination,process_defect_rate_pct,0.009548611111111126,0.06878381617676868
+release,5.5,material_coordination,escaped_defect_rate_pct,0.003472222222222227,0.04261547143123718
+release,5.5,material_coordination,total_energy_kwh,-7.779715020817834,0.14929654780868962
+release,5.5,material_coordination,total_transport_wait_min,-307.11207350566633,28.121847814278226
+release,5.5,material_coordination,total_buffer_wait_min,10.664010493638543,15.241832583530488
+release,6,health_dispatch,throughput_jobs_per_shift,0.0763888888888889,0.16073867656971705
+release,6,health_dispatch,makespan_min,-0.2336176805129203,1.3846189369275872
+release,6,health_dispatch,failures,0.016493055555555556,0.09321362037182981
+release,6,health_dispatch,downtime_all_min,0.25396956354139344,3.040871094835645
+release,6,health_dispatch,process_defect_rate_pct,-0.05642361111111111,0.09934060028099857
+release,6,health_dispatch,escaped_defect_rate_pct,-0.04513888888888889,0.07346377296024373
+release,6,health_dispatch,total_energy_kwh,-0.04451696359534788,0.18026590547509802
+release,6,health_dispatch,total_transport_wait_min,-1.6378014829399,3.0164422784409104
+release,6,health_dispatch,total_buffer_wait_min,-11.214256805601492,17.79367523080234
+release,6,preventive_maintenance,throughput_jobs_per_shift,-0.7065972222222222,0.23380433345276397
+release,6,preventive_maintenance,makespan_min,-3.5949500349729564,2.1498665162164925
+release,6,preventive_maintenance,failures,-1.2421875,0.26012123320924646
+release,6,preventive_maintenance,downtime_all_min,23.785278696286223,7.75704943196871
+release,6,preventive_maintenance,process_defect_rate_pct,-2.0616319444444446,0.3169241364345575
+release,6,preventive_maintenance,escaped_defect_rate_pct,-1.15625,0.17279452906918497
+release,6,preventive_maintenance,total_energy_kwh,0.09027559784285641,0.22970344315194136
+release,6,preventive_maintenance,total_transport_wait_min,12.051361170236321,5.481947748549749
+release,6,preventive_maintenance,total_buffer_wait_min,3.051735755161091,10.979475092251974
+release,6,quality_inspection,throughput_jobs_per_shift,-0.5086805555555556,0.11005235754894752
+release,6,quality_inspection,makespan_min,4.195520689610349,0.9689421799909077
+release,6,quality_inspection,failures,0.014756944444444444,0.027057858464858916
+release,6,quality_inspection,downtime_all_min,0.48505382186458373,0.8124395997474788
+release,6,quality_inspection,process_defect_rate_pct,0.006076388888888883,0.050826296917700964
+release,6,quality_inspection,escaped_defect_rate_pct,-7.873263888888889,0.6350788851779678
+release,6,quality_inspection,total_energy_kwh,3.164200501225677,0.2834581585293061
+release,6,quality_inspection,total_transport_wait_min,7.216449660063518e-16,0.0
+release,6,quality_inspection,total_buffer_wait_min,10.792834336010989,7.738880045258342
+release,6,energy_management,throughput_jobs_per_shift,-0.03298611111111111,0.030387468306174663
+release,6,energy_management,makespan_min,0.27774636846096407,0.18704613424947986
+release,6,energy_management,failures,-0.0008680555555555555,0.016807629128527034
+release,6,energy_management,downtime_all_min,-0.08455364057410736,0.49359735324586823
+release,6,energy_management,process_defect_rate_pct,-0.013020833333333322,0.029778023135942258
+release,6,energy_management,escaped_defect_rate_pct,-0.012152777777777762,0.018053121224146772
+release,6,energy_management,total_energy_kwh,-5.33832385802507,0.24557525464659236
+release,6,energy_management,total_transport_wait_min,0.9509256621293619,0.7485941176385013
+release,6,energy_management,total_buffer_wait_min,3.7788584607710742,6.886362547026147
+release,6,material_coordination,throughput_jobs_per_shift,0.5798611111111112,0.10651491265329008
+release,6,material_coordination,makespan_min,-3.2798095649418135,0.5032465729941578
+release,6,material_coordination,failures,0.028645833333333332,0.05222823550810727
+release,6,material_coordination,downtime_all_min,0.9882426573582952,1.6344988015912008
+release,6,material_coordination,process_defect_rate_pct,-0.054687499999999986,0.07716344356342249
+release,6,material_coordination,escaped_defect_rate_pct,-0.01909722222222222,0.05597385827505327
+release,6,material_coordination,total_energy_kwh,-7.674233210310943,0.13298963479992754
+release,6,material_coordination,total_transport_wait_min,-164.69473129597444,13.874926855928408
+release,6,material_coordination,total_buffer_wait_min,2.72168789409071,10.481329543713036
+weight,0,health_dispatch,throughput_jobs_per_shift,0.0,0.0
+weight,0,health_dispatch,makespan_min,-1.638195751891342e-14,0.0
+weight,0,health_dispatch,failures,0.0,0.0
+weight,0,health_dispatch,downtime_all_min,-2.245117672019761e-15,0.0
+weight,0,health_dispatch,process_defect_rate_pct,2.7755575615628914e-17,0.0
+weight,0,health_dispatch,escaped_defect_rate_pct,1.850371707708594e-17,0.0
+weight,0,health_dispatch,total_energy_kwh,-2.7632217501781674e-15,0.0
+weight,0,health_dispatch,total_transport_wait_min,-1.252084855549482e-14,0.0
+weight,0,health_dispatch,total_buffer_wait_min,-6.624330713596767e-15,0.0
+weight,9,health_dispatch,throughput_jobs_per_shift,-0.05642361111111111,0.136381482516578
+weight,9,health_dispatch,makespan_min,0.7406058060303855,0.9456442282205899
+weight,9,health_dispatch,failures,0.1449652777777778,0.10596025490150623
+weight,9,health_dispatch,downtime_all_min,3.7871252894811542,3.0921902438822935
+weight,9,health_dispatch,process_defect_rate_pct,0.009548611111111117,0.13960679510988497
+weight,9,health_dispatch,escaped_defect_rate_pct,0.004340277777777778,0.08246901040171856
+weight,9,health_dispatch,total_energy_kwh,0.08656882711889836,0.15202748122855836
+weight,9,health_dispatch,total_transport_wait_min,-9.710945191063008,9.178752143168161
+weight,9,health_dispatch,total_buffer_wait_min,-2.652760026413177,27.844847037310696
+weight,18,health_dispatch,throughput_jobs_per_shift,0.0546875,0.15775715749039576
+weight,18,health_dispatch,makespan_min,-0.8526960368783447,1.1074220463417928
+weight,18,health_dispatch,failures,0.04600694444444445,0.12568935740461817
+weight,18,health_dispatch,downtime_all_min,0.4503646687988043,4.0062752692321135
+weight,18,health_dispatch,process_defect_rate_pct,0.06163194444444445,0.1437630262479462
+weight,18,health_dispatch,escaped_defect_rate_pct,0.030381944444444444,0.08836144353461298
+weight,18,health_dispatch,total_energy_kwh,-0.1498281142475085,0.17312678522624025
+weight,18,health_dispatch,total_transport_wait_min,-10.60611315348295,11.210494534356787
+weight,18,health_dispatch,total_buffer_wait_min,-26.569722365323646,23.745462875637454
+weight,36,health_dispatch,throughput_jobs_per_shift,-0.0078125,0.16268714274779408
+weight,36,health_dispatch,makespan_min,0.018618344084276452,1.2143111015225834
+weight,36,health_dispatch,failures,0.014756944444444444,0.1276679000844593
+weight,36,health_dispatch,downtime_all_min,-0.1034159654931362,3.773709137700925
+weight,36,health_dispatch,process_defect_rate_pct,0.07899305555555557,0.1450568433040207
+weight,36,health_dispatch,escaped_defect_rate_pct,0.02777777777777779,0.07998410383121295
+weight,36,health_dispatch,total_energy_kwh,-0.06490153404267869,0.17473985836546754
+weight,36,health_dispatch,total_transport_wait_min,4.528877987507839,14.616140638036843
+weight,36,health_dispatch,total_buffer_wait_min,-16.005082106560614,31.959082160784426
+weight,72,health_dispatch,throughput_jobs_per_shift,-0.1918402777777778,0.17727821616274908
+weight,72,health_dispatch,makespan_min,1.477573715692709,1.325001669057907
+weight,72,health_dispatch,failures,0.1111111111111111,0.12842072364699703
+weight,72,health_dispatch,downtime_all_min,3.1775753714789983,4.085583726677933
+weight,72,health_dispatch,process_defect_rate_pct,0.014756944444444444,0.1651255612030116
+weight,72,health_dispatch,escaped_defect_rate_pct,0.004340277777777772,0.09774257215827936
+weight,72,health_dispatch,total_energy_kwh,0.02880764301519667,0.22420821246760214
+weight,72,health_dispatch,total_transport_wait_min,-17.801839883814242,12.501980417672442
+weight,72,health_dispatch,total_buffer_wait_min,-1.917465224042922,46.2787690094281
+weight,144,health_dispatch,throughput_jobs_per_shift,-0.4756944444444444,0.25137367911404185
+weight,144,health_dispatch,makespan_min,5.459393465999165,1.4769357899355882
+weight,144,health_dispatch,failures,0.052083333333333336,0.13642247059385745
+weight,144,health_dispatch,downtime_all_min,0.9609335144658784,4.191176546998106
+weight,144,health_dispatch,process_defect_rate_pct,-0.004340277777777766,0.17534834719899486
+weight,144,health_dispatch,escaped_defect_rate_pct,-0.015625000000000007,0.10584331380556984
+weight,144,health_dispatch,total_energy_kwh,0.32613266938852464,0.24195157694444538
+weight,144,health_dispatch,total_transport_wait_min,-2.888619504178357,16.949649733207767
+weight,144,health_dispatch,total_buffer_wait_min,-7.076177626687153,76.2088125283884
+standby,2,energy_management,throughput_jobs_per_shift,-0.19010416666666666,0.0987971299776966
+standby,2,energy_management,makespan_min,1.4803729125624057,0.683578223723452
+standby,2,energy_management,failures,0.057291666666666664,0.06205423100183857
+standby,2,energy_management,downtime_all_min,1.8549412535827667,1.906184917914282
+standby,2,energy_management,process_defect_rate_pct,0.07638888888888888,0.11223681642323823
+standby,2,energy_management,escaped_defect_rate_pct,0.05468750000000002,0.06786238353623311
+standby,2,energy_management,total_energy_kwh,-7.603035637456504,0.34909193245640413
+standby,2,energy_management,total_transport_wait_min,-2.661555222781447,8.53712077103041
+standby,2,energy_management,total_buffer_wait_min,11.007445135767648,21.16346605014183
+standby,4,energy_management,throughput_jobs_per_shift,-0.09809027777777778,0.04662819399901198
+standby,4,energy_management,makespan_min,0.5685122721365423,0.28733121956297636
+standby,4,energy_management,failures,0.0234375,0.0261377381123912
+standby,4,energy_management,downtime_all_min,0.5636573508033887,0.6983087532051276
+standby,4,energy_management,process_defect_rate_pct,-0.016493055555555552,0.04985059874444478
+standby,4,energy_management,escaped_defect_rate_pct,-0.004340277777777764,0.027595208195405427
+standby,4,energy_management,total_energy_kwh,-6.918430737384941,0.3385907986551304
+standby,4,energy_management,total_transport_wait_min,1.8044724830479515,1.106275210761826
+standby,4,energy_management,total_buffer_wait_min,16.73459144931519,12.77824463768222
+standby,6,energy_management,throughput_jobs_per_shift,-0.0859375,0.04634135467701706
+standby,6,energy_management,makespan_min,0.47093208470834735,0.2922570155284985
+standby,6,energy_management,failures,0.028645833333333332,0.025370981686410117
+standby,6,energy_management,downtime_all_min,0.6324832320102809,0.6951439873152798
+standby,6,energy_management,process_defect_rate_pct,-0.02864583333333333,0.0472180949052117
+standby,6,energy_management,escaped_defect_rate_pct,-0.013020833333333324,0.026079557209719658
+standby,6,energy_management,total_energy_kwh,-6.3410000256693815,0.3328697872330304
+standby,6,energy_management,total_transport_wait_min,1.412888267899054,0.9688756555419398
+standby,6,energy_management,total_buffer_wait_min,15.157662090213794,13.213935864650157
+standby,8,energy_management,throughput_jobs_per_shift,-0.06944444444444445,0.04468037602426525
+standby,8,energy_management,makespan_min,0.36719724613343785,0.2819504248494761
+standby,8,energy_management,failures,0.020833333333333332,0.023771352172408926
+standby,8,energy_management,downtime_all_min,0.4612292256156776,0.6712164951208539
+standby,8,energy_management,process_defect_rate_pct,-0.015625,0.04496467347075443
+standby,8,energy_management,escaped_defect_rate_pct,-0.005208333333333326,0.024495198548677256
+standby,8,energy_management,total_energy_kwh,-5.83949626553235,0.32776708293369516
+standby,8,energy_management,total_transport_wait_min,1.3698722785052073,0.9555675373014512
+standby,8,energy_management,total_buffer_wait_min,12.535125156580804,12.535550807070546
+standby,10,energy_management,throughput_jobs_per_shift,-0.06076388888888889,0.04297633349459303
+standby,10,energy_management,makespan_min,0.2494903502877493,0.2569260555106962
+standby,10,energy_management,failures,0.015625,0.022423139206589657
+standby,10,energy_management,downtime_all_min,0.3328415455201633,0.6342549409481152
+standby,10,energy_management,process_defect_rate_pct,-0.021701388888888888,0.04492477350261889
+standby,10,energy_management,escaped_defect_rate_pct,-0.006944444444444438,0.024095746347251906
+standby,10,energy_management,total_energy_kwh,-5.409896407738468,0.3223797555390222
+standby,10,energy_management,total_transport_wait_min,1.0842026767850528,0.8680279364993377
+standby,10,energy_management,total_buffer_wait_min,12.098098315296761,12.532163994394937
+standby,15,energy_management,throughput_jobs_per_shift,-0.021701388888888888,0.046844873125265384
+standby,15,energy_management,makespan_min,0.18676237613726698,0.27900415973132675
+standby,15,energy_management,failures,0.010416666666666666,0.024772686050067348
+standby,15,energy_management,downtime_all_min,0.2320258679966061,0.6714844445041729
+standby,15,energy_management,process_defect_rate_pct,-0.015625,0.044625568529291566
+standby,15,energy_management,escaped_defect_rate_pct,-0.001736111111111102,0.023510767875084885
+standby,15,energy_management,total_energy_kwh,-4.517160547430688,0.31750196794861907
+standby,15,energy_management,total_transport_wait_min,0.7900777687782191,1.0633123019361321
+standby,15,energy_management,total_buffer_wait_min,9.015787145926868,12.851707581042827
+pm,"(0.6, 2)",preventive_maintenance,throughput_jobs_per_shift,0.006076388888888889,0.021511717581012807
+pm,"(0.6, 2)",preventive_maintenance,makespan_min,-0.5994421462618754,0.7044766620223589
+pm,"(0.6, 2)",preventive_maintenance,failures,-0.1328125,0.07143908731941878
+pm,"(0.6, 2)",preventive_maintenance,downtime_all_min,1.2215451844654093,2.3321585075077382
+pm,"(0.6, 2)",preventive_maintenance,process_defect_rate_pct,-0.29861111111111116,0.11084774208065394
+pm,"(0.6, 2)",preventive_maintenance,escaped_defect_rate_pct,-0.1840277777777778,0.07032260848063543
+pm,"(0.6, 2)",preventive_maintenance,total_energy_kwh,-0.023481493002963157,0.08331800688020846
+pm,"(0.6, 2)",preventive_maintenance,total_transport_wait_min,-5.046383376593007,1.811828837418843
+pm,"(0.6, 2)",preventive_maintenance,total_buffer_wait_min,-2.3471844193925824,2.6022546281734256
+pm,"(0.6, 4)",preventive_maintenance,throughput_jobs_per_shift,-0.001736111111111111,0.019089189210332987
+pm,"(0.6, 4)",preventive_maintenance,makespan_min,0.024881205311986676,0.7181326017167712
+pm,"(0.6, 4)",preventive_maintenance,failures,-0.1293402777777778,0.07200621784349093
+pm,"(0.6, 4)",preventive_maintenance,downtime_all_min,6.548795419328466,2.5019860818447617
+pm,"(0.6, 4)",preventive_maintenance,process_defect_rate_pct,-0.2847222222222223,0.11252517354292041
+pm,"(0.6, 4)",preventive_maintenance,escaped_defect_rate_pct,-0.17100694444444445,0.0696324967986445
+pm,"(0.6, 4)",preventive_maintenance,total_energy_kwh,0.11035341981257914,0.09505647977593128
+pm,"(0.6, 4)",preventive_maintenance,total_transport_wait_min,-10.288218490927816,3.097159644821856
+pm,"(0.6, 4)",preventive_maintenance,total_buffer_wait_min,-4.158059949549204,4.003483008164981
+pm,"(0.6, 6)",preventive_maintenance,throughput_jobs_per_shift,-0.014756944444444444,0.02331884738438217
+pm,"(0.6, 6)",preventive_maintenance,makespan_min,1.3324225598630093,0.6860266781747846
+pm,"(0.6, 6)",preventive_maintenance,failures,-0.140625,0.07997882821770746
+pm,"(0.6, 6)",preventive_maintenance,downtime_all_min,11.669800831743437,2.967351836072604
+pm,"(0.6, 6)",preventive_maintenance,process_defect_rate_pct,-0.3177083333333334,0.12299580022223561
+pm,"(0.6, 6)",preventive_maintenance,escaped_defect_rate_pct,-0.2048611111111111,0.07946330504943859
+pm,"(0.6, 6)",preventive_maintenance,total_energy_kwh,0.3396496168866456,0.09115605621832797
+pm,"(0.6, 6)",preventive_maintenance,total_transport_wait_min,-15.30694560655415,4.151047444126055
+pm,"(0.6, 6)",preventive_maintenance,total_buffer_wait_min,-4.475498197379039,4.661685785358262
+pm,"(0.6, 8)",preventive_maintenance,throughput_jobs_per_shift,-0.009548611111111112,0.024359600088922927
+pm,"(0.6, 8)",preventive_maintenance,makespan_min,2.4795110982419764,0.8513148669831945
+pm,"(0.6, 8)",preventive_maintenance,failures,-0.14322916666666666,0.07985290155000976
+pm,"(0.6, 8)",preventive_maintenance,downtime_all_min,16.819223977885414,3.208741200573905
+pm,"(0.6, 8)",preventive_maintenance,process_defect_rate_pct,-0.3098958333333334,0.11768639408677034
+pm,"(0.6, 8)",preventive_maintenance,escaped_defect_rate_pct,-0.19444444444444445,0.07347755646321881
+pm,"(0.6, 8)",preventive_maintenance,total_energy_kwh,0.5483490129218704,0.11451076624218426
+pm,"(0.6, 8)",preventive_maintenance,total_transport_wait_min,-19.832716228787163,5.018053062317453
+pm,"(0.6, 8)",preventive_maintenance,total_buffer_wait_min,-6.156092753362433,6.198654548108454
+pm,"(0.6, 10)",preventive_maintenance,throughput_jobs_per_shift,-0.015625,0.024120249909104975
+pm,"(0.6, 10)",preventive_maintenance,makespan_min,3.538890879972441,0.9157097847209774
+pm,"(0.6, 10)",preventive_maintenance,failures,-0.1171875,0.07390556828484957
+pm,"(0.6, 10)",preventive_maintenance,downtime_all_min,23.225254924421257,3.391650269388016
+pm,"(0.6, 10)",preventive_maintenance,process_defect_rate_pct,-0.32118055555555564,0.11732101373206233
+pm,"(0.6, 10)",preventive_maintenance,escaped_defect_rate_pct,-0.2074652777777778,0.07700141236020591
+pm,"(0.6, 10)",preventive_maintenance,total_energy_kwh,0.7678800278786767,0.12359437698393372
+pm,"(0.6, 10)",preventive_maintenance,total_transport_wait_min,-26.30574776187177,5.78138699275231
+pm,"(0.6, 10)",preventive_maintenance,total_buffer_wait_min,-7.118006363562539,7.689504606874104
+pm,"(0.6, 12)",preventive_maintenance,throughput_jobs_per_shift,-0.033854166666666664,0.031173643425786896
+pm,"(0.6, 12)",preventive_maintenance,makespan_min,4.7772131208407025,0.9796837980068231
+pm,"(0.6, 12)",preventive_maintenance,failures,-0.1076388888888889,0.07329816875297077
+pm,"(0.6, 12)",preventive_maintenance,downtime_all_min,28.988091752364337,3.641535346864357
+pm,"(0.6, 12)",preventive_maintenance,process_defect_rate_pct,-0.3168402777777779,0.11049373542211847
+pm,"(0.6, 12)",preventive_maintenance,escaped_defect_rate_pct,-0.1953125,0.07406981448958688
+pm,"(0.6, 12)",preventive_maintenance,total_energy_kwh,0.9854713028695442,0.13596965304377168
+pm,"(0.6, 12)",preventive_maintenance,total_transport_wait_min,-30.24107794963077,6.603555280926644
+pm,"(0.6, 12)",preventive_maintenance,total_buffer_wait_min,-7.400610900533288,8.574111085591651
+pm,"(0.67, 2)",preventive_maintenance,throughput_jobs_per_shift,0.057291666666666664,0.11410328919332116
+pm,"(0.67, 2)",preventive_maintenance,makespan_min,-3.728119086423602,1.3025723549244885
+pm,"(0.67, 2)",preventive_maintenance,failures,-0.5321180555555556,0.13834619213908084
+pm,"(0.67, 2)",preventive_maintenance,downtime_all_min,-6.577780993615416,4.413728695666748
+pm,"(0.67, 2)",preventive_maintenance,process_defect_rate_pct,-1.1015625,0.2499906677781803
+pm,"(0.67, 2)",preventive_maintenance,escaped_defect_rate_pct,-0.6440972222222222,0.1538712536403095
+pm,"(0.67, 2)",preventive_maintenance,total_energy_kwh,-0.3500794215793057,0.14494606166639673
+pm,"(0.67, 2)",preventive_maintenance,total_transport_wait_min,-12.963491128711608,4.564350542040186
+pm,"(0.67, 2)",preventive_maintenance,total_buffer_wait_min,-12.531401655900646,12.868847661815572
+pm,"(0.67, 4)",preventive_maintenance,throughput_jobs_per_shift,-0.06510416666666667,0.12261699152295462
+pm,"(0.67, 4)",preventive_maintenance,makespan_min,-2.706606896005013,1.4190276933739119
+pm,"(0.67, 4)",preventive_maintenance,failures,-0.5260416666666666,0.1531213442544157
+pm,"(0.67, 4)",preventive_maintenance,downtime_all_min,3.099218725411735,4.837880188690608
+pm,"(0.67, 4)",preventive_maintenance,process_defect_rate_pct,-1.2118055555555556,0.2603852636104318
+pm,"(0.67, 4)",preventive_maintenance,escaped_defect_rate_pct,-0.6866319444444444,0.1610836352117493
+pm,"(0.67, 4)",preventive_maintenance,total_energy_kwh,-0.16386227259381977,0.15328729772123417
+pm,"(0.67, 4)",preventive_maintenance,total_transport_wait_min,-30.875946572615085,6.883092423667998
+pm,"(0.67, 4)",preventive_maintenance,total_buffer_wait_min,-17.61648990242191,12.920469891285048
+pm,"(0.67, 6)",preventive_maintenance,throughput_jobs_per_shift,-0.2769097222222222,0.13774832677715132
+pm,"(0.67, 6)",preventive_maintenance,makespan_min,-0.7215533491621251,1.4266497763177468
+pm,"(0.67, 6)",preventive_maintenance,failures,-0.5164930555555556,0.1455794980695172
+pm,"(0.67, 6)",preventive_maintenance,downtime_all_min,13.410470185420165,4.675003088779496
+pm,"(0.67, 6)",preventive_maintenance,process_defect_rate_pct,-1.1927083333333333,0.26632847731201165
+pm,"(0.67, 6)",preventive_maintenance,escaped_defect_rate_pct,-0.6736111111111112,0.15902852969684678
+pm,"(0.67, 6)",preventive_maintenance,total_energy_kwh,0.22093693412658233,0.17105044211365616
+pm,"(0.67, 6)",preventive_maintenance,total_transport_wait_min,-46.18163791553277,9.504795808629865
+pm,"(0.67, 6)",preventive_maintenance,total_buffer_wait_min,-19.616468597039248,14.55093820045774
+pm,"(0.67, 8)",preventive_maintenance,throughput_jobs_per_shift,-0.4782986111111111,0.14886404079949805
+pm,"(0.67, 8)",preventive_maintenance,makespan_min,0.6385837807447514,1.5076124707594232
+pm,"(0.67, 8)",preventive_maintenance,failures,-0.5329861111111112,0.15360118059617364
+pm,"(0.67, 8)",preventive_maintenance,downtime_all_min,22.558215749275448,4.7678817265487226
+pm,"(0.67, 8)",preventive_maintenance,process_defect_rate_pct,-1.1770833333333333,0.278280216000631
+pm,"(0.67, 8)",preventive_maintenance,escaped_defect_rate_pct,-0.6631944444444444,0.16331372581907463
+pm,"(0.67, 8)",preventive_maintenance,total_energy_kwh,0.5621186481619337,0.1654735868296081
+pm,"(0.67, 8)",preventive_maintenance,total_transport_wait_min,-60.76847707535727,12.034766673623409
+pm,"(0.67, 8)",preventive_maintenance,total_buffer_wait_min,-22.297085542717053,17.033565398628124
+pm,"(0.67, 10)",preventive_maintenance,throughput_jobs_per_shift,-0.6588541666666666,0.16048739159586622
+pm,"(0.67, 10)",preventive_maintenance,makespan_min,1.894577547524967,1.59806674541674
+pm,"(0.67, 10)",preventive_maintenance,failures,-0.5833333333333334,0.16065885442826155
+pm,"(0.67, 10)",preventive_maintenance,downtime_all_min,31.1966852261367,5.073255116545951
+pm,"(0.67, 10)",preventive_maintenance,process_defect_rate_pct,-1.1458333333333333,0.2575986694266905
+pm,"(0.67, 10)",preventive_maintenance,escaped_defect_rate_pct,-0.6597222222222222,0.1585438280805792
+pm,"(0.67, 10)",preventive_maintenance,total_energy_kwh,0.8214432166619301,0.18131418278440248
+pm,"(0.67, 10)",preventive_maintenance,total_transport_wait_min,-70.28756378189239,14.504609784527588
+pm,"(0.67, 10)",preventive_maintenance,total_buffer_wait_min,-26.21651657392402,20.614658090179685
+pm,"(0.67, 12)",preventive_maintenance,throughput_jobs_per_shift,-0.8732638888888888,0.17931688661323036
+pm,"(0.67, 12)",preventive_maintenance,makespan_min,3.745697954474047,1.6217635440497356
+pm,"(0.67, 12)",preventive_maintenance,failures,-0.6076388888888888,0.16071977490847322
+pm,"(0.67, 12)",preventive_maintenance,downtime_all_min,40.330281781464436,5.353940416369781
+pm,"(0.67, 12)",preventive_maintenance,process_defect_rate_pct,-1.2248263888888888,0.26889311558499157
+pm,"(0.67, 12)",preventive_maintenance,escaped_defect_rate_pct,-0.7048611111111112,0.15887562578164838
+pm,"(0.67, 12)",preventive_maintenance,total_energy_kwh,1.162350892929269,0.19655517994056204
+pm,"(0.67, 12)",preventive_maintenance,total_transport_wait_min,-82.47581619338398,17.424944536504896
+pm,"(0.67, 12)",preventive_maintenance,total_buffer_wait_min,-28.212999314352793,23.75255436612681
+pm,"(0.74, 2)",preventive_maintenance,throughput_jobs_per_shift,0.4800347222222222,0.2618079738348672
+pm,"(0.74, 2)",preventive_maintenance,makespan_min,-7.917789834355024,2.3679084243266653
+pm,"(0.74, 2)",preventive_maintenance,failures,-1.125,0.23545344556790376
+pm,"(0.74, 2)",preventive_maintenance,downtime_all_min,-21.720820437837645,7.1776912589743915
+pm,"(0.74, 2)",preventive_maintenance,process_defect_rate_pct,-2.1484375,0.35499429072494193
+pm,"(0.74, 2)",preventive_maintenance,escaped_defect_rate_pct,-1.2265625,0.20364683225619906
+pm,"(0.74, 2)",preventive_maintenance,total_energy_kwh,-0.8724672855134546,0.25633597031160227
+pm,"(0.74, 2)",preventive_maintenance,total_transport_wait_min,9.248730267124733,17.314496902981595
+pm,"(0.74, 2)",preventive_maintenance,total_buffer_wait_min,-29.635769184198537,37.452434836185645
+pm,"(0.74, 4)",preventive_maintenance,throughput_jobs_per_shift,0.1840277777777778,0.25716061851385114
+pm,"(0.74, 4)",preventive_maintenance,makespan_min,-6.188709574972384,2.3284038458848926
+pm,"(0.74, 4)",preventive_maintenance,failures,-1.1024305555555556,0.23357899583700825
+pm,"(0.74, 4)",preventive_maintenance,downtime_all_min,-9.08992469149874,7.094754918544226
+pm,"(0.74, 4)",preventive_maintenance,process_defect_rate_pct,-2.1753472222222223,0.3629346370039084
+pm,"(0.74, 4)",preventive_maintenance,escaped_defect_rate_pct,-1.2326388888888888,0.20514485178303254
+pm,"(0.74, 4)",preventive_maintenance,total_energy_kwh,-0.500636552597685,0.24941323259823125
+pm,"(0.74, 4)",preventive_maintenance,total_transport_wait_min,-19.560353289133,17.528566568342704
+pm,"(0.74, 4)",preventive_maintenance,total_buffer_wait_min,-36.374273459380454,37.67483423212865
+pm,"(0.74, 6)",preventive_maintenance,throughput_jobs_per_shift,-0.14322916666666666,0.2501850346368494
+pm,"(0.74, 6)",preventive_maintenance,makespan_min,-4.425903610391891,2.2523333891812296
+pm,"(0.74, 6)",preventive_maintenance,failures,-1.1458333333333333,0.23476859201316874
+pm,"(0.74, 6)",preventive_maintenance,downtime_all_min,1.5724044036103815,6.953345897573133
+pm,"(0.74, 6)",preventive_maintenance,process_defect_rate_pct,-2.107638888888889,0.3606976251111589
+pm,"(0.74, 6)",preventive_maintenance,escaped_defect_rate_pct,-1.1831597222222223,0.20071501665024227
+pm,"(0.74, 6)",preventive_maintenance,total_energy_kwh,-0.15840495250787656,0.25319492958445966
+pm,"(0.74, 6)",preventive_maintenance,total_transport_wait_min,-40.63326990405643,21.145841965834315
+pm,"(0.74, 6)",preventive_maintenance,total_buffer_wait_min,-28.805712760201274,35.95353656040251
+pm,"(0.74, 8)",preventive_maintenance,throughput_jobs_per_shift,-0.4184027777777778,0.2623043044660459
+pm,"(0.74, 8)",preventive_maintenance,makespan_min,-2.5820603855735964,2.3855890348417432
+pm,"(0.74, 8)",preventive_maintenance,failures,-1.1970486111111112,0.24339247171657502
+pm,"(0.74, 8)",preventive_maintenance,downtime_all_min,12.447454631978502,7.342587166265907
+pm,"(0.74, 8)",preventive_maintenance,process_defect_rate_pct,-2.150173611111111,0.3615257843251416
+pm,"(0.74, 8)",preventive_maintenance,escaped_defect_rate_pct,-1.2144097222222223,0.20496119609724484
+pm,"(0.74, 8)",preventive_maintenance,total_energy_kwh,0.2721257510232433,0.2797864588323482
+pm,"(0.74, 8)",preventive_maintenance,total_transport_wait_min,-61.84837368560981,23.70294460705224
+pm,"(0.74, 8)",preventive_maintenance,total_buffer_wait_min,-31.88061257624669,39.92954837886985
+pm,"(0.74, 10)",preventive_maintenance,throughput_jobs_per_shift,-0.7647569444444444,0.2695006572507457
+pm,"(0.74, 10)",preventive_maintenance,makespan_min,-0.46063457604948177,2.344261693666969
+pm,"(0.74, 10)",preventive_maintenance,failures,-1.2005208333333333,0.23741859317028902
+pm,"(0.74, 10)",preventive_maintenance,downtime_all_min,23.887015437309095,7.290893447237881
+pm,"(0.74, 10)",preventive_maintenance,process_defect_rate_pct,-2.1588541666666665,0.3678344563710083
+pm,"(0.74, 10)",preventive_maintenance,escaped_defect_rate_pct,-1.2317708333333333,0.21084448481311324
+pm,"(0.74, 10)",preventive_maintenance,total_energy_kwh,0.6458280523587315,0.2785569400037976
+pm,"(0.74, 10)",preventive_maintenance,total_transport_wait_min,-81.54351467971452,25.924512513310674
+pm,"(0.74, 10)",preventive_maintenance,total_buffer_wait_min,-17.133542568393757,43.75327118530447
+pm,"(0.74, 12)",preventive_maintenance,throughput_jobs_per_shift,-1.1796875,0.2606928936607902
+pm,"(0.74, 12)",preventive_maintenance,makespan_min,2.7179467707131937,2.294083080186617
+pm,"(0.74, 12)",preventive_maintenance,failures,-1.1458333333333333,0.23704801470434367
+pm,"(0.74, 12)",preventive_maintenance,downtime_all_min,38.10994601746932,7.299063568089913
+pm,"(0.74, 12)",preventive_maintenance,process_defect_rate_pct,-2.1588541666666665,0.35415032220803344
+pm,"(0.74, 12)",preventive_maintenance,escaped_defect_rate_pct,-1.2326388888888888,0.1947208424077045
+pm,"(0.74, 12)",preventive_maintenance,total_energy_kwh,1.1704147456477836,0.27235392445973533
+pm,"(0.74, 12)",preventive_maintenance,total_transport_wait_min,-101.2886399292874,27.56811231034829
+pm,"(0.74, 12)",preventive_maintenance,total_buffer_wait_min,-9.165427806525095,41.474888940293575
+pm,"(0.81, 2)",preventive_maintenance,throughput_jobs_per_shift,1.0529513888888888,0.3331334209847894
+pm,"(0.81, 2)",preventive_maintenance,makespan_min,-13.024104578164515,2.924090859388693
+pm,"(0.81, 2)",preventive_maintenance,failures,-1.8090277777777777,0.29332044461973794
+pm,"(0.81, 2)",preventive_maintenance,downtime_all_min,-34.579416819757775,8.725920831531615
+pm,"(0.81, 2)",preventive_maintenance,process_defect_rate_pct,-3.474826388888889,0.38704540717324054
+pm,"(0.81, 2)",preventive_maintenance,escaped_defect_rate_pct,-1.9288194444444444,0.2209324735640219
+pm,"(0.81, 2)",preventive_maintenance,total_energy_kwh,-1.4248587529823296,0.31721517947910893
+pm,"(0.81, 2)",preventive_maintenance,total_transport_wait_min,16.56542148808053,24.625884113697154
+pm,"(0.81, 2)",preventive_maintenance,total_buffer_wait_min,-83.61214424822896,65.51311410866631
+pm,"(0.81, 4)",preventive_maintenance,throughput_jobs_per_shift,0.6979166666666666,0.3474564809289472
+pm,"(0.81, 4)",preventive_maintenance,makespan_min,-10.292108242411036,3.018671801628594
+pm,"(0.81, 4)",preventive_maintenance,failures,-1.8350694444444444,0.27950359257711743
+pm,"(0.81, 4)",preventive_maintenance,downtime_all_min,-15.540723892945557,8.35507667235877
+pm,"(0.81, 4)",preventive_maintenance,process_defect_rate_pct,-3.5277777777777777,0.401767301272435
+pm,"(0.81, 4)",preventive_maintenance,escaped_defect_rate_pct,-1.9626736111111112,0.22635740153467676
+pm,"(0.81, 4)",preventive_maintenance,total_energy_kwh,-0.8387775002111074,0.3313532986240558
+pm,"(0.81, 4)",preventive_maintenance,total_transport_wait_min,-28.976334987661023,24.389999014979843
+pm,"(0.81, 4)",preventive_maintenance,total_buffer_wait_min,-82.49642619233606,64.93816719164181
+pm,"(0.81, 6)",preventive_maintenance,throughput_jobs_per_shift,0.3038194444444444,0.3342318539196981
+pm,"(0.81, 6)",preventive_maintenance,makespan_min,-6.930495345816874,2.9045989286754526
+pm,"(0.81, 6)",preventive_maintenance,failures,-1.8619791666666667,0.29524114375547605
+pm,"(0.81, 6)",preventive_maintenance,downtime_all_min,3.7182125356763183,8.76339016593538
+pm,"(0.81, 6)",preventive_maintenance,process_defect_rate_pct,-3.5052083333333335,0.4062630028982599
+pm,"(0.81, 6)",preventive_maintenance,escaped_defect_rate_pct,-1.9670138888888888,0.24024298799747956
+pm,"(0.81, 6)",preventive_maintenance,total_energy_kwh,-0.17562289491537608,0.3211813858291476
+pm,"(0.81, 6)",preventive_maintenance,total_transport_wait_min,-70.90365752128744,26.046532155016607
+pm,"(0.81, 6)",preventive_maintenance,total_buffer_wait_min,-71.03684730856124,63.64901734712727
+pm,"(0.81, 8)",preventive_maintenance,throughput_jobs_per_shift,-0.11979166666666667,0.34580656521980957
+pm,"(0.81, 8)",preventive_maintenance,makespan_min,-3.180531508478403,2.9503598020234114
+pm,"(0.81, 8)",preventive_maintenance,failures,-1.8732638888888888,0.28417821830045176
+pm,"(0.81, 8)",preventive_maintenance,downtime_all_min,23.13160963200471,8.651141920045855
+pm,"(0.81, 8)",preventive_maintenance,process_defect_rate_pct,-3.592013888888889,0.41069737353111035
+pm,"(0.81, 8)",preventive_maintenance,escaped_defect_rate_pct,-2.017361111111111,0.2459819945334334
+pm,"(0.81, 8)",preventive_maintenance,total_energy_kwh,0.5409156578116221,0.32579521370666487
+pm,"(0.81, 8)",preventive_maintenance,total_transport_wait_min,-105.48932779437638,30.275022415820416
+pm,"(0.81, 8)",preventive_maintenance,total_buffer_wait_min,-59.70309608726135,66.62782178841785
+pm,"(0.81, 10)",preventive_maintenance,throughput_jobs_per_shift,-0.4782986111111111,0.3415227110547797
+pm,"(0.81, 10)",preventive_maintenance,makespan_min,0.7315387585488794,3.1102102763017205
+pm,"(0.81, 10)",preventive_maintenance,failures,-1.8810763888888888,0.28100880749997936
+pm,"(0.81, 10)",preventive_maintenance,downtime_all_min,43.503772858055186,8.587117383722543
+pm,"(0.81, 10)",preventive_maintenance,process_defect_rate_pct,-3.454861111111111,0.4135961296485857
+pm,"(0.81, 10)",preventive_maintenance,escaped_defect_rate_pct,-1.9296875,0.24599082855476606
+pm,"(0.81, 10)",preventive_maintenance,total_energy_kwh,1.319356364881298,0.36771243514088553
+pm,"(0.81, 10)",preventive_maintenance,total_transport_wait_min,-137.72331952958348,33.992220646912465
+pm,"(0.81, 10)",preventive_maintenance,total_buffer_wait_min,-51.06918150622261,70.0755244049071
+pm,"(0.81, 12)",preventive_maintenance,throughput_jobs_per_shift,-0.8385416666666666,0.35653406990616154
+pm,"(0.81, 12)",preventive_maintenance,makespan_min,4.634439804807523,3.06336233225126
+pm,"(0.81, 12)",preventive_maintenance,failures,-1.8567708333333333,0.28666324814978217
+pm,"(0.81, 12)",preventive_maintenance,downtime_all_min,64.0715840424387,8.73431351046177
+pm,"(0.81, 12)",preventive_maintenance,process_defect_rate_pct,-3.506076388888889,0.40568236507617383
+pm,"(0.81, 12)",preventive_maintenance,escaped_defect_rate_pct,-1.9713541666666667,0.2458302228149759
+pm,"(0.81, 12)",preventive_maintenance,total_energy_kwh,2.0296882493690243,0.35483313022215635
+pm,"(0.81, 12)",preventive_maintenance,total_transport_wait_min,-163.10124269829805,37.348375366772814
+pm,"(0.81, 12)",preventive_maintenance,total_buffer_wait_min,-53.15587004002388,73.41254249574556
+pm,"(0.88, 2)",preventive_maintenance,throughput_jobs_per_shift,1.5060763888888888,0.42418449156550464
+pm,"(0.88, 2)",preventive_maintenance,makespan_min,-16.489657409336516,3.2068752057165106
+pm,"(0.88, 2)",preventive_maintenance,failures,-2.4887152777777777,0.3449495978647579
+pm,"(0.88, 2)",preventive_maintenance,downtime_all_min,-40.6188609601176,10.301194198330037
+pm,"(0.88, 2)",preventive_maintenance,process_defect_rate_pct,-4.491319444444445,0.4832563628019466
+pm,"(0.88, 2)",preventive_maintenance,escaped_defect_rate_pct,-2.532986111111111,0.28482960130646884
+pm,"(0.88, 2)",preventive_maintenance,total_energy_kwh,-1.705944950147478,0.36353876965205223
+pm,"(0.88, 2)",preventive_maintenance,total_transport_wait_min,4.381323057292331,28.800774723198106
+pm,"(0.88, 2)",preventive_maintenance,total_buffer_wait_min,-150.71780113341512,72.3515456279766
+pm,"(0.88, 4)",preventive_maintenance,throughput_jobs_per_shift,0.6536458333333334,0.40961568723822606
+pm,"(0.88, 4)",preventive_maintenance,makespan_min,-10.497115380874005,3.1466307714686508
+pm,"(0.88, 4)",preventive_maintenance,failures,-2.467013888888889,0.3448495846439781
+pm,"(0.88, 4)",preventive_maintenance,downtime_all_min,-6.444432840611287,10.235310419977502
+pm,"(0.88, 4)",preventive_maintenance,process_defect_rate_pct,-4.463541666666667,0.4919631313787445
+pm,"(0.88, 4)",preventive_maintenance,escaped_defect_rate_pct,-2.5208333333333335,0.29586881340586846
+pm,"(0.88, 4)",preventive_maintenance,total_energy_kwh,-0.5615445641373209,0.36513051359530624
+pm,"(0.88, 4)",preventive_maintenance,total_transport_wait_min,-87.80216020044962,31.20765225315911
+pm,"(0.88, 4)",preventive_maintenance,total_buffer_wait_min,-124.65149292490592,74.68283135593344
+pm,"(0.88, 6)",preventive_maintenance,throughput_jobs_per_shift,-0.0859375,0.4113807977828193
+pm,"(0.88, 6)",preventive_maintenance,makespan_min,-5.092809618299021,3.185715275234677
+pm,"(0.88, 6)",preventive_maintenance,failures,-2.4713541666666665,0.3416452506688663
+pm,"(0.88, 6)",preventive_maintenance,downtime_all_min,27.22419343784052,10.091847345246492
+pm,"(0.88, 6)",preventive_maintenance,process_defect_rate_pct,-4.416666666666667,0.4916063749921751
+pm,"(0.88, 6)",preventive_maintenance,escaped_defect_rate_pct,-2.4869791666666665,0.2925534947493369
+pm,"(0.88, 6)",preventive_maintenance,total_energy_kwh,0.46020649611427483,0.38375789510277813
+pm,"(0.88, 6)",preventive_maintenance,total_transport_wait_min,-159.86571456888305,37.35477713989604
+pm,"(0.88, 6)",preventive_maintenance,total_buffer_wait_min,-114.08193165868342,74.21798764808692
+pm,"(0.88, 8)",preventive_maintenance,throughput_jobs_per_shift,-0.9253472222222222,0.40310915509973977
+pm,"(0.88, 8)",preventive_maintenance,makespan_min,1.0083435598454866,3.1250204051638084
+pm,"(0.88, 8)",preventive_maintenance,failures,-2.5078125,0.3255253945705956
+pm,"(0.88, 8)",preventive_maintenance,downtime_all_min,60.09804271574816,9.664814678607325
+pm,"(0.88, 8)",preventive_maintenance,process_defect_rate_pct,-4.397569444444445,0.48819753195205706
+pm,"(0.88, 8)",preventive_maintenance,escaped_defect_rate_pct,-2.46875,0.2837077372786516
+pm,"(0.88, 8)",preventive_maintenance,total_energy_kwh,1.6979095328796165,0.3702109867697989
+pm,"(0.88, 8)",preventive_maintenance,total_transport_wait_min,-215.2430835702816,42.96099197795172
+pm,"(0.88, 8)",preventive_maintenance,total_buffer_wait_min,-91.15398974388391,78.925109416764
+pm,"(0.88, 10)",preventive_maintenance,throughput_jobs_per_shift,-1.7300347222222223,0.4182098130726688
+pm,"(0.88, 10)",preventive_maintenance,makespan_min,7.462662666435652,3.2674947399343734
+pm,"(0.88, 10)",preventive_maintenance,failures,-2.4401041666666665,0.32810501354676846
+pm,"(0.88, 10)",preventive_maintenance,downtime_all_min,95.39183767880061,9.671823460537965
+pm,"(0.88, 10)",preventive_maintenance,process_defect_rate_pct,-4.323784722222222,0.4608271200970231
+pm,"(0.88, 10)",preventive_maintenance,escaped_defect_rate_pct,-2.4166666666666665,0.2688517635712473
+pm,"(0.88, 10)",preventive_maintenance,total_energy_kwh,2.8717389029782985,0.3872357129211066
+pm,"(0.88, 10)",preventive_maintenance,total_transport_wait_min,-245.2172928610586,46.37355246080537
+pm,"(0.88, 10)",preventive_maintenance,total_buffer_wait_min,-86.15386850810776,81.15248923526283
+pm,"(0.88, 12)",preventive_maintenance,throughput_jobs_per_shift,-2.5225694444444446,0.44592405676644464
+pm,"(0.88, 12)",preventive_maintenance,makespan_min,13.897899407558315,3.3228900256169656
+pm,"(0.88, 12)",preventive_maintenance,failures,-2.4661458333333335,0.33486418552222474
+pm,"(0.88, 12)",preventive_maintenance,downtime_all_min,128.08795150952756,9.845733923677017
+pm,"(0.88, 12)",preventive_maintenance,process_defect_rate_pct,-4.370659722222222,0.47852465015644796
+pm,"(0.88, 12)",preventive_maintenance,escaped_defect_rate_pct,-2.4461805555555554,0.2804476401310896
+pm,"(0.88, 12)",preventive_maintenance,total_energy_kwh,4.025948897482526,0.3775330540467543
+pm,"(0.88, 12)",preventive_maintenance,total_transport_wait_min,-260.0787283448716,48.62025943749734
+pm,"(0.88, 12)",preventive_maintenance,total_buffer_wait_min,-88.54107768826071,87.98766474106992

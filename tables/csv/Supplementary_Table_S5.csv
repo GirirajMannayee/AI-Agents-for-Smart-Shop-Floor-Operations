@@ -1,0 +1,11 @@
+﻿Indicator,Expression,Unit,Preferred direction,Time base,Note on interpretation
+Throughput,Jobs completed by 480 min,jobs per shift,Higher,Shift,Shows the use of capacity in the reference case
+Makespan,Completion time of the last job,min,Lower,Batch,Sensitive to late failures
+Mean tardiness,"Mean of max(0, completion − due date)",min,Lower,Batch,Due dates are synthetic and tight
+Process defect rate,Jobs with at least one defect / 100 jobs,%,Lower,Batch,Counted before inspection
+Escaped defect rate,Jobs still defective after rework / 100 jobs,%,Lower,Batch,Equal to the process rate without QI
+Failures,Number of failure events,count,Lower,Batch,To be read together with downtime
+Downtime,"Service time + repair time, all machines",min,Lower,Batch,Includes service and repair
+Availability,Equation 7,%,Higher,Shift,Model indicator for comparisons
+Batch energy,Equation 6,kWh,Lower,Batch,Machines and vehicles; reference power values
+Transport waiting,Time between completion and pick-up,min,Lower,Batch,Sum over 200 transfers
